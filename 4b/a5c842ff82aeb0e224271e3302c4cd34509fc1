@@ -1,0 +1,27 @@
+finpilot/wc_reward.py
+  s_6b81f3f355eb95::t_10b10911a77687 92-100,107,112-113,117,130,136-138,141-142,350-351,353
+  s_6b81f3f355eb95::t_d58ca94c25ab32 1-91,101-106,108-111,114-116,118-129,131-135,139-140,143-208,210,212-233,235-317,321-349,352,354-363
+  s_6b81f3f355eb95::t_63923b6157769d 209,211,234
+  s_6b81f3f355eb95::t_34e1c35b8adae4 318-320
+finpilot/test_wc_reward.py
+  s_6b81f3f355eb95::t_57237bdfe10b16 2,6-17,20-116,118-119,124-188
+  s_6b81f3f355eb95::t_34e1c35b8adae4 120-123
+  s_6b81f3f355eb95::t_9c8ceb00a35bde 1,3-5,18-19
+  s_6b81f3f355eb95::t_63923b6157769d 117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4ba5c842ff82aeb0e224271e3302c4cd34509fc1",
+  "prompts": {},
+  "sessions": {
+    "s_6b81f3f355eb95": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d465a5df-c56f-4335-ac36-a6dbff9a8db5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
