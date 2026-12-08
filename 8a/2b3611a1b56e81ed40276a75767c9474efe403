@@ -1,0 +1,52 @@
+finpilot/test_gen_dept_eval.py
+  s_75267cca50ab44::t_af49f0d5686bc9 61-64,68
+  s_75267cca50ab44::t_9cadfb88cd0294 4,65-67
+finpilot/candidates/investments_portfolio.jsonl
+  s_75267cca50ab44::t_7f5617542c2025 1-6,16-20
+finpilot/candidates/personal_tax.jsonl
+  s_4c4d9ae3adc9dc::t_cb10899f0f10e0 3,6-20,37-38
+finpilot/candidates/banking_credit.jsonl
+  s_4c4d9ae3adc9dc::t_cb10899f0f10e0 1-12
+finpilot/candidates/corporate_finance.jsonl
+  s_4c4d9ae3adc9dc::t_cb10899f0f10e0 4
+  s_75267cca50ab44::t_7f5617542c2025 5,8,15-20
+finpilot/gen_dept_eval.py
+  s_4c4d9ae3adc9dc::t_c180322f2522ec 307,322-323,337,339,353,380,385,398-400,406-407,457-458,784
+  s_4c4d9ae3adc9dc::t_aa836ce9fb409f 294
+  s_75267cca50ab44::t_3290c1ab13ad78 552,876,936-937
+  s_75267cca50ab44::t_279745e175fc9a 19,25,178-179,350,358
+finpilot/candidates/stratified_60.jsonl
+  s_4c4d9ae3adc9dc::t_cb10899f0f10e0 1,6-7,10,13,31-37
+  s_75267cca50ab44::t_7f5617542c2025 14,41-47
+finpilot/candidates/all_departments.jsonl
+  s_75267cca50ab44::t_7f5617542c2025 45,48,55-60,161-166,176-180,211,214-215,218-219
+  s_4c4d9ae3adc9dc::t_cb10899f0f10e0 3,6-20,37-38,44,121-132
+finpilot/candidates/fixed_income.jsonl
+  s_75267cca50ab44::t_7f5617542c2025 11,14-15,18-19
+finpilot/candidates/overlap_log.json
+  s_4c4d9ae3adc9dc::t_83c0e5df1521f1 56-57,59-63,76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8a2b3611a1b56e81ed40276a75767c9474efe403",
+  "prompts": {},
+  "sessions": {
+    "s_4c4d9ae3adc9dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a256ab-aa24-7bb3-8a4f-10acd01d5997",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_75267cca50ab44": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25683-5f8d-7b30-a836-158a8d3c9e68",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
