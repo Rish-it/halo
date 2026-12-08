@@ -1,0 +1,35 @@
+finpilot/gen_us_uk.py
+  s_2e7c318a80ef1d::t_52c4480aabae61 48,184
+  s_2e7c318a80ef1d::t_2a1eb0ef4e9920 1-7,9-10,17-47,49-83,88-96,101-103,108-131,133-152,159-168,179-183,192-202,204-214,218-220,223-228,233-247,267-285
+  s_2e7c318a80ef1d::t_343137fc872b93 11-16
+  s_2e7c318a80ef1d::t_514b4bee90289c 8,132,153-158,169-178,185-191,203,215-217,221-222,229-232,248-266
+  s_477fedbc768c46::t_d34e4dbee6a165 84-87,97-100,104-107
+finpilot/test_gen_us_uk.py
+  s_2e7c318a80ef1d::t_77fa3ae021e6c7 1-14,16-24,37-50,54-64,73-77,83
+  s_2e7c318a80ef1d::t_514b4bee90289c 25-36,51-53,65-72
+  s_477fedbc768c46::t_17e4614f777b9d 15,78-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "978862e971fbfa8283b977dde4a367c5b2663985",
+  "prompts": {},
+  "sessions": {
+    "s_2e7c318a80ef1d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a25602-47a6-7c81-a932-e3aa766bfafd",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_477fedbc768c46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25602-47a6-7c81-a932-e3aa766bfafd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
