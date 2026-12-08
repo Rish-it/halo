@@ -1,0 +1,28 @@
+finpilot/test_vllm_mini.py
+  s_0f9bbf1337b53c::t_1d8916dd42c2b1 119,122-123
+  s_0f9bbf1337b53c::t_9fc2349abcfa22 112-118,120-121,124-206
+finpilot/vllm_mini.py
+  s_0f9bbf1337b53c::t_ca7e7ac3e04d19 103
+  s_0f9bbf1337b53c::t_9fc2349abcfa22 222-228,231-234
+  s_0f9bbf1337b53c::t_5920597abc0b6a 39-45,92-102,104-109,205-221,229-230,235-241
+  s_0f9bbf1337b53c::t_8aa7b970725dd4 242-243
+finpilot/modal_app.py
+  s_0f9bbf1337b53c::t_1e4c67b9456fbe 442-450,452-458,460-461,469,485-486,489-492,496,501,505-506,510-511,518,521-530,533,535-537,624,626-627,733,735
+  s_0f9bbf1337b53c::t_9fc2349abcfa22 507-509,539
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ba543255d716bf32f95b92410e794a15e418ecbe",
+  "prompts": {},
+  "sessions": {
+    "s_0f9bbf1337b53c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f1259db4-acb1-4b77-a30f-b6e07a7bd35f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
