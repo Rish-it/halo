@@ -1,0 +1,21 @@
+finpilot/test_eval_agent.py
+  s_9b8fe4505a55d3::t_7eb05274e3537d 190-206
+finpilot/eval_agent.py
+  s_9b8fe4505a55d3::t_d1998fde09af3b 18-19,129,159,178,184,188,249,322-323
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ccce5b7165164b2fb7550357ce856b210e96cdbe",
+  "prompts": {},
+  "sessions": {
+    "s_9b8fe4505a55d3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "879a14c3-e026-41b5-8566-4ae8f12e5e4e",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
