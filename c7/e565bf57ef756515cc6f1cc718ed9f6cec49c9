@@ -1,0 +1,40 @@
+finpilot/gen_data.py
+  s_b9b583fc8b9918::t_99608c64ed42d9 566-568
+  s_867cf4dbe6f157::t_ed4895390f3955 69
+  s_90187632925fe0::t_2834716c5f5324 569
+finpilot/test_gen_data.py
+  s_b9b583fc8b9918::t_99608c64ed42d9 29-45
+  s_b9b583fc8b9918::t_5513220cf1cc2f 46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c7e565bf57ef756515cc6f1cc718ed9f6cec49c9",
+  "prompts": {},
+  "sessions": {
+    "s_867cf4dbe6f157": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9e80353d-c445-4e37-82f3-127065fc6250",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_90187632925fe0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f88d5c96-f1b3-4529-88cc-baf98a9f0a99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_b9b583fc8b9918": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "852366ea-fff1-4c2b-bb14-89761442814b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
