@@ -1,0 +1,23 @@
+finpilot/modal_app.py
+  s_6e051c9eb4b16e::t_f860f4bbdee1de 13,16,27-35,150,190,203,229,285-393,438,464-465
+finpilot/sft_v3_guard.py
+  s_6e051c9eb4b16e::t_399397725647f8 1-48
+finpilot/test_sft_v3.py
+  s_6e051c9eb4b16e::t_dc31ec80baaba9 1-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "86a0022b3b32809cc7ff1ebb2cefc54be9f29d07",
+  "prompts": {},
+  "sessions": {
+    "s_6e051c9eb4b16e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25636-8f91-7b92-bb73-050d9caadf7e",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
