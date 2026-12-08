@@ -1,0 +1,31 @@
+finpilot/test_gen_data.py
+  s_b9b583fc8b9918::t_f35dd04b73565e 5-24,27-30
+  s_b9b583fc8b9918::t_fb93059ecfe8a8 25-26
+  s_b9b583fc8b9918::t_fc17d92238763e 1-4
+finpilot/gen_data.py
+  s_b9b583fc8b9918::t_1b494f730b3965 551-552,567-568,620-624
+finpilot/test_fintools.py
+  s_b9b583fc8b9918::t_445ecdc8ea832d 142-145,147-149,153-154
+  s_b9b583fc8b9918::t_f35dd04b73565e 146
+  s_b9b583fc8b9918::t_fc17d92238763e 150-152
+finpilot/fintools.py
+  s_b9b583fc8b9918::t_73552cdf1d0aa6 271-272
+  s_b9b583fc8b9918::t_e22c12f88951c5 273
+  s_b9b583fc8b9918::t_1b494f730b3965 57,134,269-270,274,289-290,376-377
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b3c295286ebf4a6cc76fcd1f40b519338b6c4720",
+  "prompts": {},
+  "sessions": {
+    "s_b9b583fc8b9918": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "852366ea-fff1-4c2b-bb14-89761442814b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
