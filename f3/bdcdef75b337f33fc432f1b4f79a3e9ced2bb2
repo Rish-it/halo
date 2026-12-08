@@ -1,0 +1,46 @@
+finpilot/fintools_us.py
+  s_2e7c318a80ef1d::t_77fa3ae021e6c7 29
+  s_2e7c318a80ef1d::t_343137fc872b93 5,7
+  s_2e7c318a80ef1d::t_cd838f59371d04 1-4,9-28,30-67,69-100,102-113,118,124-147
+  s_2e7c318a80ef1d::t_1243e54938105d 68
+  s_477fedbc768c46::t_da1ebb606bed6a 6,8,101,114-117,119-123
+finpilot/test_fintax.py
+  s_477fedbc768c46::t_17e4614f777b9d 80-90,130-131,145,180-181,202,208-213
+  s_2e7c318a80ef1d::t_77fa3ae021e6c7 1-12,37-60,70-79,91-94,104-106,116-117,123-129,132-133,143-144,146,156-166,178-179,182-187,193-201,203-207,214-215
+  s_2e7c318a80ef1d::t_514b4bee90289c 13-36,61-69,95-103,107-115,118-122,134-142,147-155,167-177,188-192
+finpilot/fintax.py
+  s_2e7c318a80ef1d::t_cd838f59371d04 1-6,9-11,16-17,19-22,24-26,28,34-44
+  s_477fedbc768c46::t_6f38ee49e431f1 7-8,12,14-15,27,29-33
+  s_477fedbc768c46::t_da1ebb606bed6a 13
+  s_2e7c318a80ef1d::t_514b4bee90289c 18
+  s_2e7c318a80ef1d::t_1243e54938105d 23
+finpilot/fintools_uk.py
+  s_477fedbc768c46::t_da1ebb606bed6a 3,6,8,17,20,38-41,46-49,54-55,59,75,102-104,115-116
+  s_2e7c318a80ef1d::t_cd838f59371d04 1-2,4,9-16,18-19,21-37,50-53,56-58,60-74,76-101,105-114,117-129
+  s_2e7c318a80ef1d::t_a73fe0627dc369 42-45
+  s_2e7c318a80ef1d::t_343137fc872b93 5,7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f3bdcdef75b337f33fc432f1b4f79a3e9ced2bb2",
+  "prompts": {},
+  "sessions": {
+    "s_2e7c318a80ef1d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a25602-47a6-7c81-a932-e3aa766bfafd",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_477fedbc768c46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25602-47a6-7c81-a932-e3aa766bfafd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
