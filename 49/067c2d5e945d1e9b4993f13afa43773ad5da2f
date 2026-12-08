@@ -1,0 +1,42 @@
+finpilot/test_eval_agent.py
+  s_07539654a48dfc::t_72600bfa306411 407,414,421
+  s_403694f537ae96::t_f1cc64472e2b4f 313-319,343-345
+  s_07539654a48dfc::t_f0dcabbb0be119 311,320,325-329,336,340,346-360,399,408,413,419
+  s_07539654a48dfc::t_94f064e476144c 130-135,139,170
+  s_07539654a48dfc::t_98fe728929e6c8 299,312,321-324,330-335,337-339,341-342,369,380,390-392,395,400-403,405-406,409,425,428,430
+  s_403694f537ae96::t_972a2cd9b4268e 410-412
+finpilot/modal_app.py
+  s_07539654a48dfc::t_ff3758cf75b0f0 235-236
+finpilot/eval_agent.py
+  s_07539654a48dfc::t_f0dcabbb0be119 427-428,471
+  s_07539654a48dfc::t_ff3758cf75b0f0 8,140-146,148-149,151-157,171,181,306-334,337-344,354,391-393,407-409,423-424,426,431-435,478
+  s_403694f537ae96::t_972a2cd9b4268e 425,429-430
+finpilot/test_modal_app.py
+  s_07539654a48dfc::t_98fe728929e6c8 122-123
+  s_07539654a48dfc::t_72600bfa306411 86-91,95-105,108,110-115
+  s_403694f537ae96::t_f1cc64472e2b4f 92-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "49067c2d5e945d1e9b4993f13afa43773ad5da2f",
+  "prompts": {},
+  "sessions": {
+    "s_07539654a48dfc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a254d9-7e95-7ec3-8a89-9ca973f89fb2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_403694f537ae96": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a254d9-7e95-7ec3-8a89-9ca973f89fb2",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
