@@ -1,0 +1,29 @@
+finpilot/test_modal_app.py
+  s_25ebfb28d12616::t_477360b83f2f45 1-61
+finpilot/modal_app.py
+  s_90187632925fe0::t_24a2c0dec9c6a4 153-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "61ac9389f8fb803e1f11071f311e780aa3c98ff6",
+  "prompts": {},
+  "sessions": {
+    "s_25ebfb28d12616": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2540b-6aa8-7af3-b23d-fa3dcbac39dc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_90187632925fe0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f88d5c96-f1b3-4529-88cc-baf98a9f0a99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
