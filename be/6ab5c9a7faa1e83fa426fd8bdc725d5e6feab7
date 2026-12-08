@@ -1,0 +1,19 @@
+finpilot/test_fintools.py
+  s_867cf4dbe6f157::t_7f64e71bdcde21 6-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "be6ab5c9a7faa1e83fa426fd8bdc725d5e6feab7",
+  "prompts": {},
+  "sessions": {
+    "s_867cf4dbe6f157": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9e80353d-c445-4e37-82f3-127065fc6250",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
