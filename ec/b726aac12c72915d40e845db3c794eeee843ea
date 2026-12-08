@@ -1,0 +1,16 @@
+finpilot/eval_agent.py
+  h_0e3d6b6eb02b89 85,87-91,134-139,153,160-161,163-164,175-184,187-191,193-216,218-219,253,255-257,268-285,292,306-307,323-325,342,344
+finpilot/test_eval_agent.py
+  h_0e3d6b6eb02b89 142-143,147,260-342,374,376-401,403-415,427-430,440-464
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ecb726aac12c72915d40e845db3c794eeee843ea",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
