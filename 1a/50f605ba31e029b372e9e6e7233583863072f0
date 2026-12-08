@@ -1,0 +1,28 @@
+finpilot/hf_jobs.md
+  s_05d74d93f9cdd2::t_a79738e75d224a 5,11,13-14
+  s_05d74d93f9cdd2::t_d6c716205a31b3 1-4,6-10,12,15-39
+finpilot/modal_app.py
+  s_05d74d93f9cdd2::t_a50a7688bdb069 3-5,31,54-58,115,126-137,156,161-178,187-200,237-245,257-266,270-272
+  s_05d74d93f9cdd2::t_d82f928631ac69 83-86
+  s_05d74d93f9cdd2::t_aecd53d4dd3479 1,6-7,9-10,12-14,16,18-19,21-30,32-40,43-53,59-82,87-114,117-125,138-155,157-160,179-186,201-236,246-256,267-269,273-277
+  s_05d74d93f9cdd2::t_b5901b1e3ea7be 41-42
+  s_05d74d93f9cdd2::t_eb9101dd21e4e3 116
+finpilot/README.md
+  s_05d74d93f9cdd2::t_b5901b1e3ea7be 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1a50f605ba31e029b372e9e6e7233583863072f0",
+  "prompts": {},
+  "sessions": {
+    "s_05d74d93f9cdd2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a253c4-66a5-7ce2-b6a5-21c4ba6f5776",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
