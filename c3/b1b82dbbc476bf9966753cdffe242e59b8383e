@@ -1,0 +1,32 @@
+finpilot/sources/README.md
+  h_0e3d6b6eb02b89 3
+finpilot/sources/fetch.py
+  h_0e3d6b6eb02b89 12,91-96,113-142,172-176,218,224,228,260-263,267,270-274,480-481,491,546,632-662,674-677,681-701,718,722,724,734,748,755,759,763-775,786,790,794,798,803,807,811,815,833-835,842,844,848,852,860,881-882
+finpilot/sources/manifest.json
+  h_0e3d6b6eb02b89 2,11-15,17-33,38-42,44-60,313-317,322-326,329-340,479-483,485,487-493
+finpilot/sources/raw/egazette.gov.in_WriteReadData_2025_265620.pdf_page_158_94c145ef.md
+  h_0e3d6b6eb02b89 1-77
+finpilot/sources/raw/egazette.gov.in_WriteReadData_2026_271439.pdf_page_1_d367148c.md
+  h_0e3d6b6eb02b89 1-54
+finpilot/sources/raw/egazette.gov.in_WriteReadData_2026_271439.pdf_page_29_8e4b4387.md
+  h_0e3d6b6eb02b89 1-58
+finpilot/sources/raw/egazette.gov.in_WriteReadData_2026_271439.pdf_page_84_86e7b0e6.md
+  h_0e3d6b6eb02b89 1-140
+finpilot/sources/raw/egazette.gov.in_WriteReadData_2026_271439.pdf_page_9_61e639b7.md
+  h_0e3d6b6eb02b89 1-113
+finpilot/sources/scrape_index.json
+  h_0e3d6b6eb02b89 2,5,211-270
+finpilot/sources/test_sources.py
+  h_0e3d6b6eb02b89 15,18,24,56-61,90-91,157,159-160,162-169,172-204,206-207,265-270,342-418,469-494
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c3b1b82dbbc476bf9966753cdffe242e59b8383e",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
