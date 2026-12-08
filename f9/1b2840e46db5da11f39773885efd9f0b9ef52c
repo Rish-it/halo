@@ -1,0 +1,19 @@
+finpilot/gen_data.py
+  s_fdbdd18044764a::t_552c52cfbe3c4c 641
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f91b2840e46db5da11f39773885efd9f0b9ef52c",
+  "prompts": {},
+  "sessions": {
+    "s_fdbdd18044764a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253f8-d651-75c1-97c0-b14d3f0086e3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
