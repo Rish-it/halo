@@ -1,0 +1,39 @@
+finpilot/fintools.py
+  s_c824d6caa0e6d8::t_874bc0591d3a4c 16-21,786-787
+finpilot/test_jurisdiction.py
+  s_90187632925fe0::t_2b3370f821c107 15,38-43
+finpilot/assemble_sft_v3.py
+  s_6e051c9eb4b16e::t_e598f6826cc44d 1-182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b6449936081b3bfd496ec59802339ee15c03365b",
+  "prompts": {},
+  "sessions": {
+    "s_6e051c9eb4b16e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25636-8f91-7b92-bb73-050d9caadf7e",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_90187632925fe0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f88d5c96-f1b3-4529-88cc-baf98a9f0a99",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_c824d6caa0e6d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4dfaea7c-03ab-464e-bfd5-0d30f01db1e9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
