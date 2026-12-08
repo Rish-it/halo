@@ -1,0 +1,16 @@
+finpilot/hf_jobs.py
+  h_0e3d6b6eb02b89 24,82-87,117-119,127-132,180,204-209,251-265,271-274,310-313,316,318-319,326-352
+finpilot/test_hf_jobs.py
+  h_0e3d6b6eb02b89 69-80,214-251,285-287
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "642e63b254cce2df01fb1ec0b18ad4bee3ec6d2c",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
