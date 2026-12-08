@@ -1,0 +1,22 @@
+finpilot/test_fintools.py
+  s_867cf4dbe6f157::t_8d0b6d045e91dd 1-102
+finpilot/fintools.py
+  s_867cf4dbe6f157::t_e490030bd54e88 1,3-5,14-15,17-18,27-28,37-45,48,112-134,140,144-145,155,158-161,164-194,218-221,223-224,227,231
+  s_867cf4dbe6f157::t_9e69250736eed3 241,243-245,253-256,258-260,262,264-265,267-268,270-292,297-298,302-303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "170c6fdc742e79fe6a84d9f5d3af5154e015a00d",
+  "prompts": {},
+  "sessions": {
+    "s_867cf4dbe6f157": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9e80353d-c445-4e37-82f3-127065fc6250",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
