@@ -1,0 +1,45 @@
+finpilot/vllm_mini.py
+  s_0154e07d581f12::t_7c61a8d493ca9a 88-89
+  s_0154e07d581f12::t_07f241de758da2 28-35,103-104,109-115,121,130-131,133-134,136-156,159-161
+  s_0154e07d581f12::t_51c7a348ed8a73 165,169-171
+finpilot/test_vllm_mini.py
+  s_0154e07d581f12::t_b2bb32403f2cbf 9,11-12,16-28,35-45,48,50,53,55,58-70,96-98
+  s_0154e07d581f12::t_aadbee27b556b2 99
+finpilot/rollouts.py
+  s_0154e07d581f12::t_46ccab6f222fde 165
+  s_0154e07d581f12::t_0c6ddb47a14ad3 329
+  s_0154e07d581f12::t_76a9c9e4bc135e 135
+finpilot/modal_app.py
+  s_0154e07d581f12::t_ef504034f42fa0 347
+  s_0154e07d581f12::t_4fd190b6934363 375-376
+  s_0154e07d581f12::t_97a1555abf699a 388-390
+  s_0154e07d581f12::t_4824c1b0b2adb6 433-436
+  s_0154e07d581f12::t_82ea3f3fc9f176 448
+  s_0154e07d581f12::t_eef0dcd59f6cf3 546-549,553-554
+  s_0154e07d581f12::t_f37975c42f1b58 408-411
+  s_0154e07d581f12::t_6329cbbc0c0366 407,413-416,419-420
+  s_0154e07d581f12::t_de7f566c2906a7 393,395
+  s_0154e07d581f12::t_7c4f15d4612a79 455-457
+  s_0154e07d581f12::t_f8aa038722f715 423
+  s_0154e07d581f12::t_41ad12ddfee675 451
+finpilot/test_rollouts.py
+  s_0154e07d581f12::t_b19a3b9e97dc98 215
+finpilot/test_modal_app.py
+  s_0154e07d581f12::t_84c1e5fcddde0f 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "27efc3a1b874b017019258c013c8086d59c51e2f",
+  "prompts": {},
+  "sessions": {
+    "s_0154e07d581f12": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "07257874-3d99-42e5-913e-e40ad4b0845f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
