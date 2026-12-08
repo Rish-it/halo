@@ -1,0 +1,19 @@
+finpilot/modal_app.py
+  s_0154e07d581f12::t_8bd99586d571a7 465
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d341b0bdcf925fbd3b62c311f67efa88c0829d4f",
+  "prompts": {},
+  "sessions": {
+    "s_0154e07d581f12": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "07257874-3d99-42e5-913e-e40ad4b0845f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
