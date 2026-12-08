@@ -1,0 +1,19 @@
+finpilot/README.md
+  s_51b84668e3c7cb::t_5e37749290e9c0 4-5,11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "926ea42d2ee03099874bc875faff5ae9b4e5c5f0",
+  "prompts": {},
+  "sessions": {
+    "s_51b84668e3c7cb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "78c28244-2eab-49df-b9bb-c8497b2f1055",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
