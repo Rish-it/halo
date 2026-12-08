@@ -1,0 +1,39 @@
+finpilot/sources/README.md
+  s_6b81f3f355eb95::t_a64e33965232db 3-7
+finpilot/sources/fetch.py
+  s_6b81f3f355eb95::t_f765b6fb483825 11,17,19,22,29,85-86,89-115,135-137,158,164-201,215-216,218,227-229,266,410,416,421-468,470,472,474,480-481,483-484,486-493,496-503,506,516-520,522,525-535,537-538,542,566,568-574,609-619,653-661,669-671,673-675,677-679,681-687,689,691,745-753,771-782,800-807,809-812,816-845,848-852,855-858,874,883,891-896
+finpilot/sources/manifest.json
+  s_6c2d3ec1406cf8::t_b570d8d7b4b25d 2,39-62,202-220,285-303,444-462,524-549,604-633,638-642,644
+finpilot/sources/raw/egazette.gov.in_WriteReadData_2025_265620.pdf_caae7205.md
+  s_6c2d3ec1406cf8::t_d7b8fc67f49104 1-544
+finpilot/sources/raw/math.libretexts.org_Bookshelves_Applied_Mathematics_Applied_Finite_Mathematics___158c99b5.md
+  s_6c2d3ec1406cf8::t_bffae4ea5a0a78 1-407
+finpilot/sources/raw/math.libretexts.org_Bookshelves_Applied_Mathematics_Applied_Finite_Mathematics___620e1cfe.md
+  s_6c2d3ec1406cf8::t_f0f0376d724d0e 1-227
+finpilot/sources/scrape_index.json
+  s_6c2d3ec1406cf8::t_1ebc44c1da843f 2-3,5,187-220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e7478ee64bb68e819cf75d008fa0ab5f0bb81933",
+  "prompts": {},
+  "sessions": {
+    "s_6b81f3f355eb95": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d465a5df-c56f-4335-ac36-a6dbff9a8db5",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_6c2d3ec1406cf8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a25469-c1ac-7c70-aa83-6df300984d23",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
