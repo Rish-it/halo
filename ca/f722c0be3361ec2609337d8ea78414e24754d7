@@ -1,0 +1,27 @@
+finpilot/gen_data.py
+  s_63684e35f717f9::t_83af0c42f8a706 20-23
+finpilot/fintools.py
+  s_63684e35f717f9::t_a105a9eeb92c03 3-4,22,29,36,55,79-91,97,101-102,104-105,145-146,149-162,165-167,178-179,209-211,231-234,240-241,261-262
+finpilot/gen_hard_india.py
+  s_63684e35f717f9::t_d40e589988b07d 1-631
+finpilot/hard_india_overlap.py
+  s_63684e35f717f9::t_e5c993a7297acf 1-174
+finpilot/test_hard_india.py
+  s_63684e35f717f9::t_1b31c01fca8817 1-207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "caf722c0be3361ec2609337d8ea78414e24754d7",
+  "prompts": {},
+  "sessions": {
+    "s_63684e35f717f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "69586b1e-9ec0-4348-a222-ccf5c1bbc7e7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
