@@ -1,0 +1,24 @@
+finpilot/.gitignore
+  h_0e3d6b6eb02b89 9-13
+finpilot/data/b37/manifest.json
+  h_0e3d6b6eb02b89 1-214
+finpilot/data/b37/nocall.jsonl
+  h_0e3d6b6eb02b89 1-900
+finpilot/data/b37/probe.jsonl
+  h_0e3d6b6eb02b89 1-240
+finpilot/gen_nocall.py
+  h_0e3d6b6eb02b89 1-928
+finpilot/test_gen_nocall.py
+  h_0e3d6b6eb02b89 1-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "311e0d99224f454939c9f662274056fb04036b13",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
