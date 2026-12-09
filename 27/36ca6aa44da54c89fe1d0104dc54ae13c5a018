@@ -1,0 +1,25 @@
+finpilot/build_v5.py
+  s_63684e35f717f9::t_867555ddacf678 34,124-133,235-254,265,269-272,308-311,394-396,740-760,767,769-773,801-819,829-830,841-842,849-853,863-865,908-938,1040-1042,1051,1062,1117-1121
+finpilot/data/v5/CARD.md
+  s_63684e35f717f9::t_ff8582a1c3bcd5 21-23,110-112,131-132,145
+finpilot/fincalc.py
+  s_63684e35f717f9::t_28e05f4ca8cff7 77-83,93,121-122
+finpilot/test_build_v5.py
+  s_63684e35f717f9::t_67a48588c33334 74-81,134-160,328-360,440-442,447-449
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2736ca6aa44da54c89fe1d0104dc54ae13c5a018",
+  "prompts": {},
+  "sessions": {
+    "s_63684e35f717f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "69586b1e-9ec0-4348-a222-ccf5c1bbc7e7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
