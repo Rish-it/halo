@@ -1,0 +1,40 @@
+finpilot/compare_public_eval.py
+  h_0e3d6b6eb02b89 1-79
+finpilot/data/public_eval_ids.json
+  h_0e3d6b6eb02b89 1-10573
+finpilot/eval_agent.py
+  h_0e3d6b6eb02b89 56-58,63
+finpilot/fincalc.py
+  h_0e3d6b6eb02b89 1-121
+finpilot/modal_app.py
+  h_0e3d6b6eb02b89 394-425,448-455,470,507-520
+finpilot/public_eval.py
+  h_0e3d6b6eb02b89 1-390
+finpilot/public_eval_api.py
+  h_0e3d6b6eb02b89 1-135
+finpilot/public_eval_bfcl.py
+  h_0e3d6b6eb02b89 1-124
+finpilot/public_eval_calculate.py
+  h_0e3d6b6eb02b89 1-154
+finpilot/public_eval_data.py
+  h_0e3d6b6eb02b89 1-136
+finpilot/public_eval_finance.py
+  h_0e3d6b6eb02b89 1-147
+finpilot/public_eval_vllm.py
+  h_0e3d6b6eb02b89 1-170
+finpilot/test_public_eval.py
+  h_0e3d6b6eb02b89 1-295
+finpilot/test_public_eval_calculate.py
+  h_0e3d6b6eb02b89 1-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a189b19d6e2add9ae07c6b89484cc942ee3cc5ec",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
