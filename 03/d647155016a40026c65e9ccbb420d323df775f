@@ -1,0 +1,22 @@
+finpilot/README.md
+  h_0e3d6b6eb02b89 19,32,34
+finpilot/build_overlap_manifest.py
+  h_0e3d6b6eb02b89 1-87
+finpilot/fresh_eval.py
+  h_0e3d6b6eb02b89 6-9,31,62-68,71-72,74,79-90,104-108,113-115,119-121,124,126-128,134,136-147,218-322,352-395,397-402,406,498-517,646-647,788-813
+finpilot/fresh_overlap_manifest.json
+  h_0e3d6b6eb02b89 1-44369
+finpilot/test_fresh_eval.py
+  h_0e3d6b6eb02b89 3,12-15,17,20,22,24-26,31-32,67-77,82,84-93,177-203,219,222-227,229-300
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "03d647155016a40026c65e9ccbb420d323df775f",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
