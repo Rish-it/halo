@@ -1,0 +1,24 @@
+finpilot/.gitignore
+  h_0e3d6b6eb02b89 1-2
+finpilot/fintools.py
+  h_0e3d6b6eb02b89 19,24,659,682,731,744-769,857
+finpilot/gen_hard_india.py
+  h_0e3d6b6eb02b89 14,19,545,570
+finpilot/hard_india_overlap.py
+  h_0e3d6b6eb02b89 14,16,22,52,56-59,65,67-68
+finpilot/test_fintools.py
+  h_0e3d6b6eb02b89 3,510-515
+finpilot/test_fintools_dept.py
+  h_0e3d6b6eb02b89 121,131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e87c61fe101a2a90b258600deb81784ddd47af70",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
