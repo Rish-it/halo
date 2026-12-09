@@ -1,0 +1,14 @@
+ops/research/R34-onpolicy-dpo.md
+  h_0e3d6b6eb02b89 1-472
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "09efdf423194417a1bedb26303d74c1c4f5412e3",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
