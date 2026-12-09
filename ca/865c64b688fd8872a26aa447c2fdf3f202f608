@@ -1,0 +1,40 @@
+finpilot/dpo_pairs.py
+  s_978d5d31447e34::t_7a47412da378cf 542-550,590-594,596-603,608-610
+  s_978d5d31447e34::t_50a0d4b8f2dda5 527-528
+  s_978d5d31447e34::t_3805b743c55889 42,54-58,64-65,67-68,75,86-89,258,351-353,358-359,361-362,367,374-377,466,566-567,618-621
+  s_978d5d31447e34::t_a38ebfc0de4a0e 604-607
+finpilot/modal_app.py
+  s_978d5d31447e34::t_67ebdcb271f354 54-55,675-682,801
+  s_978d5d31447e34::t_d5095949224569 30,39,48-53,56,558-568,577,588,590,592-594,597-600,615-618,624-626,634-643,647-651,662-672,739,800
+  s_978d5d31447e34::t_a38ebfc0de4a0e 644-646
+  s_978d5d31447e34::t_a4254b44efae30 673-674
+finpilot/test_modal_app.py
+  s_978d5d31447e34::t_67ebdcb271f354 162-175
+  s_978d5d31447e34::t_da72699188b072 13,105-134,137-160
+  s_978d5d31447e34::t_a38ebfc0de4a0e 135-136
+  s_978d5d31447e34::t_f477ccf021417a 161
+finpilot/rl-r1-dpo.yaml
+  s_978d5d31447e34::t_5e6f9307dfb92f 1-53
+finpilot/test_dpo_pairs.py
+  s_978d5d31447e34::t_982ddc3c44cd47 512-521,523-532,536-566,570-575,579-581
+  s_978d5d31447e34::t_fd1ea83edb88c2 18
+  s_978d5d31447e34::t_e1090de59679d4 259-267,577
+  s_978d5d31447e34::t_72d2c3997da5ab 522
+  s_978d5d31447e34::t_a38ebfc0de4a0e 533-535,567-569,576,578
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ca865c64b688fd8872a26aa447c2fdf3f202f608",
+  "prompts": {},
+  "sessions": {
+    "s_978d5d31447e34": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bd7a1c0e-e163-4017-887f-b694674a9fc4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
