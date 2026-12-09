@@ -1,0 +1,24 @@
+.gitignore
+  h_0e3d6b6eb02b89 117-119
+finpilot/.gitignore
+  h_0e3d6b6eb02b89 5-8
+finpilot/assemble_b28.py
+  h_0e3d6b6eb02b89 1-363
+finpilot/data/b28/distill.jsonl
+  h_0e3d6b6eb02b89 1-2237
+finpilot/data/b28/manifest.json
+  h_0e3d6b6eb02b89 1-11289
+finpilot/test_assemble_b28.py
+  h_0e3d6b6eb02b89 1-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0068f5c6940ed36455ced2adf9315d5f6a8fcdd0",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
