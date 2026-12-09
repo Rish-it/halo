@@ -1,0 +1,18 @@
+finpilot/gen_data.py
+  h_0e3d6b6eb02b89 1161-1164
+finpilot/test_fintools_dept.py
+  h_0e3d6b6eb02b89 121-122,132
+finpilot/test_modal_app.py
+  h_0e3d6b6eb02b89 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2fae3593662aaafaaea54255c00d35cfeb59af96",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
