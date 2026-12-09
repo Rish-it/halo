@@ -1,0 +1,30 @@
+finpilot/.gitignore
+  h_0e3d6b6eb02b89 2-3
+finpilot/README.md
+  h_0e3d6b6eb02b89 15-17
+finpilot/build_v5.py
+  h_0e3d6b6eb02b89 1-1225
+finpilot/data/v5/CARD.md
+  h_0e3d6b6eb02b89 1-148
+finpilot/fincalc.py
+  h_0e3d6b6eb02b89 63-64,67-81,87-97,121-122,145
+finpilot/fintools.py
+  h_0e3d6b6eb02b89 18-19,23,620-621
+finpilot/sft-v5.yaml
+  h_0e3d6b6eb02b89 1-49
+finpilot/test_build_v5.py
+  h_0e3d6b6eb02b89 1-453
+finpilot/train_v5.sh
+  h_0e3d6b6eb02b89 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2acefdcf135f10ba5cbf004c65e0c7824df211a5",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
