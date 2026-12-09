@@ -1,0 +1,21 @@
+finpilot/eval_agent.py
+  s_90187632925fe0::t_83b0c1065eba69 11,15,45,48-49,58,64,66-68,71,75-97,99-106,108,111-122,124-137,147,158-174,720-761,765-780,782-783,785-787,790-791,803-806,811-812,815,917-918,922
+finpilot/test_eval_dept.py
+  s_90187632925fe0::t_eb73e0ed100b4e 76,264,273-432
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9377fb831148d7f3527d8e4447240b0896f6a862",
+  "prompts": {},
+  "sessions": {
+    "s_90187632925fe0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f88d5c96-f1b3-4529-88cc-baf98a9f0a99",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
