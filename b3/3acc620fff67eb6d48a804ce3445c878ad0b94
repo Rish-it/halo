@@ -1,0 +1,16 @@
+finpilot/test_build_v5.py
+  h_0e3d6b6eb02b89 83-90
+finpilot/test_fintools.py
+  h_0e3d6b6eb02b89 517-522
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b33acc620fff67eb6d48a804ce3445c878ad0b94",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
