@@ -1,0 +1,22 @@
+finpilot/test_hf_jobs.py
+  s_978d5d31447e34::t_c071f76227f5fe 5,100-111,294-338,372-374
+finpilot/hf_jobs.py
+  s_978d5d31447e34::t_12882d6bf8eeb5 80-81,210-211,277-293,349-355
+  s_978d5d31447e34::t_0195458f1c1628 121-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "46fd7ad5c8adec975cc792fabc2b280a3e7fa25a",
+  "prompts": {},
+  "sessions": {
+    "s_978d5d31447e34": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bd7a1c0e-e163-4017-887f-b694674a9fc4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
