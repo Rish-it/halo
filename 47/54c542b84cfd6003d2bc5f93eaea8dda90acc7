@@ -1,0 +1,18 @@
+finpilot/README.md
+  h_0e3d6b6eb02b89 18-38
+finpilot/fresh_eval.py
+  h_0e3d6b6eb02b89 1-461
+finpilot/test_fresh_eval.py
+  h_0e3d6b6eb02b89 1-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4754c542b84cfd6003d2bc5f93eaea8dda90acc7",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
