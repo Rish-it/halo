@@ -1,0 +1,25 @@
+finpilot/compare_public_eval.py
+  s_90187632925fe0::t_29fff6a88013b6 56-57
+finpilot/public_eval.py
+  s_90187632925fe0::t_c39228e53104fd 43,215-230,235-242,246-257,259-262,305,327,351-352,451,475,502-506
+finpilot/public_eval_bfcl.py
+  s_90187632925fe0::t_e7f92e36cff951 75,80-82
+finpilot/test_public_eval.py
+  s_90187632925fe0::t_d26abc5c822861 20,61-106,152-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "81b65274591ac2168ff034bb8979b2ee038ca20a",
+  "prompts": {},
+  "sessions": {
+    "s_90187632925fe0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f88d5c96-f1b3-4529-88cc-baf98a9f0a99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
