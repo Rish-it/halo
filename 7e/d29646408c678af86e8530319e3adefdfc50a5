@@ -1,0 +1,21 @@
+finpilot/test_dpo_pairs.py
+  s_978d5d31447e34::t_00185e3ab7bfbd 522-523
+finpilot/dpo_pairs.py
+  s_978d5d31447e34::t_00185e3ab7bfbd 55-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7ed29646408c678af86e8530319e3adefdfc50a5",
+  "prompts": {},
+  "sessions": {
+    "s_978d5d31447e34": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bd7a1c0e-e163-4017-887f-b694674a9fc4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
