@@ -1,0 +1,25 @@
+finpilot/build_v6.py
+  s_90187632925fe0::t_f321075c362e55 1-390
+finpilot/hf_train_v5.sh
+  s_90187632925fe0::t_00c34d506d9871 4,6-7,10,13,47-49,88,101,113-115,132-133
+finpilot/hf_train_v6.sh
+  s_90187632925fe0::t_25dd6314d5b93f 1-99
+finpilot/train_v6.py
+  s_90187632925fe0::t_57bd7d5cf9446b 1-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "15a3f06e47387de181610eb05b141b23e2938a12",
+  "prompts": {},
+  "sessions": {
+    "s_90187632925fe0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f88d5c96-f1b3-4529-88cc-baf98a9f0a99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
