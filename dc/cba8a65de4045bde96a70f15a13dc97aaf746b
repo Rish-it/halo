@@ -1,0 +1,20 @@
+finpilot/build_v8_dept.py
+  h_0e3d6b6eb02b89 1-1708
+finpilot/sources/__init__.py
+  h_0e3d6b6eb02b89 1
+finpilot/sources/nemotron_finance.py
+  h_0e3d6b6eb02b89 1-560
+finpilot/test_build_v8_dept.py
+  h_0e3d6b6eb02b89 1-546
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dccba8a65de4045bde96a70f15a13dc97aaf746b",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
