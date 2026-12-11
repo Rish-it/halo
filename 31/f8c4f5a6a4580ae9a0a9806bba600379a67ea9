@@ -1,0 +1,18 @@
+finpilot/modal_eval_n11.py
+  h_0e3d6b6eb02b89 1-226
+finpilot/peer_eval.py
+  h_0e3d6b6eb02b89 1-483
+finpilot/test_modal_eval_n11.py
+  h_0e3d6b6eb02b89 1-341
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "31f8c4f5a6a4580ae9a0a9806bba600379a67ea9",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
