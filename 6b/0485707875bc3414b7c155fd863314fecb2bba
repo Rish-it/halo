@@ -1,0 +1,29 @@
+finpilot/train_v6.py
+  s_489e0933209a75::t_843f3f04322f41 12-13,39-42,54
+finpilot/hf_train_v6.sh
+  s_067baacc23235d::t_4d43dbac09c03d 50-51,53-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6b0485707875bc3414b7c155fd863314fecb2bba",
+  "prompts": {},
+  "sessions": {
+    "s_067baacc23235d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263a9-0ee8-75d2-b400-b88801dc76b2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_489e0933209a75": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a263a9-0ee8-75d2-b400-b88801dc76b2",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
