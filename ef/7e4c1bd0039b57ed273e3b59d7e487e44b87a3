@@ -1,0 +1,18 @@
+finpilot/hf_train_rl_grpo.sh
+  h_0e3d6b6eb02b89 19-32,173
+finpilot/modal_rl_grpo.py
+  h_0e3d6b6eb02b89 56-59,66,74,112-131,162-163,228,232-235,240-256,280,304-307,312,318,331-332,334,336,357,566,645-646,672,704,758,763,766-767,771,780,802,844
+finpilot/test_modal_rl_grpo.py
+  h_0e3d6b6eb02b89 12,20,110-112,117,122,134,137-138,140,142,163-175,226,232-275,397-404,461-528,532-560
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ef7e4c1bd0039b57ed273e3b59d7e487e44b87a3",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
