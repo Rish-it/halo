@@ -1,0 +1,16 @@
+finpilot/rl_prompts.py
+  h_0e3d6b6eb02b89 111-117,119,558-568,592-598,601-602,604-623,784-785,806-810,821-822,833,856-858,875-881,914,929
+finpilot/test_rl_prompts.py
+  h_0e3d6b6eb02b89 84-90,92-100,102-106,276-278,498-584,685-698
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0754847950d9e1843de7925e635b7edbb058b5f0",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
