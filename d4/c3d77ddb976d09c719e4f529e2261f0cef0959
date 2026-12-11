@@ -1,0 +1,20 @@
+finpilot/gen_data.py
+  h_0e3d6b6eb02b89 496,499-504
+finpilot/test_gen_data.py
+  h_0e3d6b6eb02b89 17,35-72
+finpilot/test_wc_reward.py
+  h_0e3d6b6eb02b89 148,153-157,159,167-169,176-197
+finpilot/wc_reward.py
+  h_0e3d6b6eb02b89 150-153,157,171-172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d4c3d77ddb976d09c719e4f529e2261f0cef0959",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
