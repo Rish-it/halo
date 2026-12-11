@@ -1,0 +1,21 @@
+finpilot/test_wc_reward.py
+  s_90187632925fe0::t_15221a50d9c56f 884-889
+finpilot/wc_reward.py
+  s_90187632925fe0::t_050e33e89490dc 151,155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e924af93abcb4d23606a09a9b540bf359e75f969",
+  "prompts": {},
+  "sessions": {
+    "s_90187632925fe0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f88d5c96-f1b3-4529-88cc-baf98a9f0a99",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
