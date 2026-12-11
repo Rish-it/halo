@@ -1,0 +1,21 @@
+finpilot/LICENSE
+  s_90187632925fe0::t_c6da38b8282ad3 1-201
+finpilot/README.md
+  s_90187632925fe0::t_46402b1995a3ed 3,5,7,9,11-13,15-26,28,30,32-39,41,43,45,47-50,52,54,56,59-61,64,67-74,76-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "37930e726b6c8d1e6cac46df91f80cb7d6a6f9e6",
+  "prompts": {},
+  "sessions": {
+    "s_90187632925fe0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f88d5c96-f1b3-4529-88cc-baf98a9f0a99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
