@@ -1,0 +1,21 @@
+finpilot/peer_eval.py
+  s_90187632925fe0::t_470d4b23fd3919 287-289,360-361,363-365,368-370,421-449,451-457,459-460,512-513,519-521,523,525-531,533-535,571-579,704
+finpilot/test_modal_eval_n11.py
+  s_90187632925fe0::t_932861a720a7e5 58,158-160,223-226,230-234,295-297,443,447,451,474,478,528-529,537-539,582-584,598,600-603,607-613,627,644-655,657-667,675,681,687-689,698-711
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "70b856c364b02740b3509a590a97e6145dca4bd9",
+  "prompts": {},
+  "sessions": {
+    "s_90187632925fe0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f88d5c96-f1b3-4529-88cc-baf98a9f0a99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
