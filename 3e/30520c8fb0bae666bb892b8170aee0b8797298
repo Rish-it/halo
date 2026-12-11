@@ -1,0 +1,29 @@
+finpilot/build_v9.py
+  s_90187632925fe0::t_1be6b126887204 102,363,366,372,1448,1564,1567-1572,1576-1585,1602-1603,1635,1645-1646
+finpilot/test_build_v9.py
+  s_0445ef01a571fb::t_ac31a96a1d5ffa 443-447,722,729-736
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3e30520c8fb0bae666bb892b8170aee0b8797298",
+  "prompts": {},
+  "sessions": {
+    "s_0445ef01a571fb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1e7d0ea4-6f5b-463d-948e-f14422847699",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_90187632925fe0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f88d5c96-f1b3-4529-88cc-baf98a9f0a99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
