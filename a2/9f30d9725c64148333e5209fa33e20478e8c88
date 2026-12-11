@@ -1,0 +1,18 @@
+finpilot/modal_app.py
+  h_0e3d6b6eb02b89 500
+finpilot/modal_eval_b44.py
+  h_0e3d6b6eb02b89 1,33-35,37,55-91,117-123,127-133,184-193,195,197-204,247
+finpilot/test_modal_eval_b44.py
+  h_0e3d6b6eb02b89 3-4,14,93,145-345
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a29f30d9725c64148333e5209fa33e20478e8c88",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
