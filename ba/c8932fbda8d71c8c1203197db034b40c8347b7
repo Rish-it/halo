@@ -1,0 +1,27 @@
+finpilot/.gitignore
+  s_90187632925fe0::t_305006581eda31 2
+finpilot/train_v6.py
+  s_90187632925fe0::t_36865efc80cb3d 28
+competition/SUBMISSION.md
+  s_90187632925fe0::t_7f12be8f9cebbb 41
+competition/submission.yaml
+  s_90187632925fe0::t_452763f1266e58 121-123,127
+finpilot/README.md
+  s_90187632925fe0::t_5447760e93a79f 41,59,86-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bac8932fbda8d71c8c1203197db034b40c8347b7",
+  "prompts": {},
+  "sessions": {
+    "s_90187632925fe0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f88d5c96-f1b3-4529-88cc-baf98a9f0a99",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
