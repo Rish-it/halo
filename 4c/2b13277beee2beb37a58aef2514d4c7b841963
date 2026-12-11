@@ -1,0 +1,20 @@
+finpilot/public_eval.py
+  h_0e3d6b6eb02b89 416-423,426-428,499,509,531-536
+finpilot/public_eval_api.py
+  h_0e3d6b6eb02b89 4,7,15,21-26,36-41,69-105,107,110-116,140-146,148-149,156,159-163,168-170,174-175,177-182,189-191,195-210,212-214,216-217,227-243
+finpilot/public_eval_calculate.py
+  h_0e3d6b6eb02b89 47-70,72-73,75-82,94,103-108,166
+finpilot/test_public_eval_api_tools.py
+  h_0e3d6b6eb02b89 1-738
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4c2b13277beee2beb37a58aef2514d4c7b841963",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
