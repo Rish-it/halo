@@ -1,0 +1,19 @@
+finpilot/README.md
+  s_d4c6a5a722bb74::t_d1b988cf095e14 41,82-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4accedcb5c248f36019e0fda4aa21c93a7ab2e3c",
+  "prompts": {},
+  "sessions": {
+    "s_d4c6a5a722bb74": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-acf30b0973c4a61a9",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
