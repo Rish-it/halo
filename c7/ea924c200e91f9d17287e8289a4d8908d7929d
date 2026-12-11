@@ -1,0 +1,19 @@
+finpilot/build_v6.py
+  s_8ebc4f50a95ff7::t_c66063ff674302 25-26,66-171,365-369,434-479,526
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c7ea924c200e91f9d17287e8289a4d8908d7929d",
+  "prompts": {},
+  "sessions": {
+    "s_8ebc4f50a95ff7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263a8-474c-7930-b21a-55159f5f8b3b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
