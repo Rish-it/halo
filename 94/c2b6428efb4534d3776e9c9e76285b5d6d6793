@@ -1,0 +1,23 @@
+finpilot/hf_train_rl_grpo.sh
+  s_90187632925fe0::t_3da5bc45f6a7ab 1-160
+finpilot/modal_rl_grpo.py
+  s_90187632925fe0::t_7aafe92b940dd7 1-855
+finpilot/test_modal_rl_grpo.py
+  s_90187632925fe0::t_18c4ca77dfb9db 1-404
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "94c2b6428efb4534d3776e9c9e76285b5d6d6793",
+  "prompts": {},
+  "sessions": {
+    "s_90187632925fe0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f88d5c96-f1b3-4529-88cc-baf98a9f0a99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
