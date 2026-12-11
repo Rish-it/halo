@@ -1,0 +1,20 @@
+finpilot/build_v7.py
+  h_0e3d6b6eb02b89 1-1063
+finpilot/hf_train_v6.sh
+  h_0e3d6b6eb02b89 67-75,83
+finpilot/test_build_v7.py
+  h_0e3d6b6eb02b89 1-196
+finpilot/train_v6.py
+  h_0e3d6b6eb02b89 43-44,51-52,54,58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7eb1309bd4b5ca7457a888caf9f0242e9ec944c3",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
