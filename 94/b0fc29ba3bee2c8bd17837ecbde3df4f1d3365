@@ -1,0 +1,21 @@
+finpilot/build_v8_dept.py
+  s_ab8b4d41d44a62::t_64a8d909787f6c 78,80,288
+finpilot/test_build_v8_dept.py
+  s_ab8b4d41d44a62::t_06a640bc0ab1c5 532
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "94b0fc29ba3bee2c8bd17837ecbde3df4f1d3365",
+  "prompts": {},
+  "sessions": {
+    "s_ab8b4d41d44a62": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-a2e0f85603cf80730",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
