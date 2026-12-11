@@ -1,0 +1,23 @@
+finpilot/build_v8_dept.py
+  s_90187632925fe0::t_03be9024d8fe09 250-251,656-657,923-925,933-934,941,956,989-991,1353-1367,1427,1430-1432,1492-1493,1531-1535,1538,1554,1556,1560-1571,1615-1618,1638-1774,1821-1829,1888-1898
+finpilot/test_build_v8_dept.py
+  s_90187632925fe0::t_b00bd5f5af3853 7,122-145,446,467,515-602
+finpilot/sources/nemotron_finance.py
+  s_90187632925fe0::t_08903fd02a9d0f 62-70,528-531
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6e494e7925045dba633d75bc5cde8d19d654ad3d",
+  "prompts": {},
+  "sessions": {
+    "s_90187632925fe0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f88d5c96-f1b3-4529-88cc-baf98a9f0a99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
