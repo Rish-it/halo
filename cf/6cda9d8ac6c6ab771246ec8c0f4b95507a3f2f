@@ -1,0 +1,21 @@
+finpilot/modal_train_cont.py
+  s_dd9ed3872eeccd::t_d85f6ecb3d85c9 1-202
+finpilot/test_modal_train_cont.py
+  s_dd9ed3872eeccd::t_a0c0d9d813a1a4 1-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cf6cda9d8ac6c6ab771246ec8c0f4b95507a3f2f",
+  "prompts": {},
+  "sessions": {
+    "s_dd9ed3872eeccd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a2641f-f5b1-7272-97a8-2f58fd0e34c5",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
