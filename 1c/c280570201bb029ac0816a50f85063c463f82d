@@ -1,0 +1,19 @@
+finpilot/test_build_v6.py
+  s_067baacc23235d::t_9a3b5545da1a23 1-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1cc280570201bb029ac0816a50f85063c463f82d",
+  "prompts": {},
+  "sessions": {
+    "s_067baacc23235d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a263a9-0ee8-75d2-b400-b88801dc76b2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
