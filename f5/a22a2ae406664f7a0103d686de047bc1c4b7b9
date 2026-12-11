@@ -1,0 +1,18 @@
+finpilot/modal_eval_n11.py
+  h_0e3d6b6eb02b89 28,72-78,142-144,152,163,173-183,187-213,228-233
+finpilot/peer_eval.py
+  h_0e3d6b6eb02b89 32-33,190
+finpilot/test_modal_eval_n11.py
+  h_0e3d6b6eb02b89 35,340-402
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f5a22a2ae406664f7a0103d686de047bc1c4b7b9",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
