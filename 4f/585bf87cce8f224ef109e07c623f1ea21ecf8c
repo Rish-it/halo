@@ -1,0 +1,21 @@
+finpilot/test_modal_eval_n11.py
+  s_07e6a3c4f04b39::t_5a6dfb3adfc5f5 281,296
+finpilot/modal_eval_n11.py
+  s_07e6a3c4f04b39::t_60805ba0f784ec 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4f585bf87cce8f224ef109e07c623f1ea21ecf8c",
+  "prompts": {},
+  "sessions": {
+    "s_07e6a3c4f04b39": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26892-8956-7513-b1b5-21403d9b4f7c",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
