@@ -1,0 +1,33 @@
+finpilot/space/build.mjs
+  s_0609326977507f::t_a0ada4bf34c614 1-157
+finpilot/space/index.html
+  s_0609326977507f::t_605da9299f7ed9 1-129
+finpilot/space/replay.test.mjs
+  s_bd10141f090085::t_ab8b22a188911c 1-69
+finpilot/space/style.css
+  s_bd10141f090085::t_62ed3323d08ac8 1-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d51defbf6d1e78221fa071e25fbc220327881d6d",
+  "prompts": {},
+  "sessions": {
+    "s_0609326977507f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26963-a71d-7d72-89cf-2fd5b8ef0883",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_bd10141f090085": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26963-a71d-7d72-89cf-2fd5b8ef0883",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
