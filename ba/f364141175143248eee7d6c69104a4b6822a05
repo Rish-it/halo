@@ -1,0 +1,33 @@
+finpilot/modal_v2.py
+  s_c327d413d68930::t_e595867630e9d5 1-203
+finpilot/test_v2.py
+  s_436ed863dc4a40::t_b131fee7a61985 1-304
+finpilot/train_v2.py
+  s_c327d413d68930::t_5ae385ae3ef0f4 1-172
+finpilot/v2_recipe.py
+  s_436ed863dc4a40::t_d18c2aa567bf26 1-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "baf364141175143248eee7d6c69104a4b6822a05",
+  "prompts": {},
+  "sessions": {
+    "s_436ed863dc4a40": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ad522739-7b4a-4acd-82c1-a124e476d554",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_c327d413d68930": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26b9d-0134-7250-b36c-164b7c4ebba8",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
