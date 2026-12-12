@@ -1,0 +1,25 @@
+competition/SUBMISSION.md
+  s_436ed863dc4a40::t_eb1f2bde79f178 1,3-6,8,10,12,14,16,18,21-24,27,29,31,33,37
+competition/results/v7-evaluation.json
+  s_436ed863dc4a40::t_368123b3e57e0f 1-397
+competition/submission.yaml
+  s_436ed863dc4a40::t_799cb67a9337a8 34-39,49-50,60-68,78,80-82,84-91,93-109,132-161,169-174,202-207,213,216,219,221-242
+finpilot/README.md
+  s_436ed863dc4a40::t_ce15f724bff3e2 3,5-8,10,12,14,17-20,23,25,27,30-34,37-39,42-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "86079c9808feddfc83dfcb0cb1f9092d57e01537",
+  "prompts": {},
+  "sessions": {
+    "s_436ed863dc4a40": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ad522739-7b4a-4acd-82c1-a124e476d554",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
