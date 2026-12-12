@@ -1,0 +1,29 @@
+finpilot/test_wc_reward.py
+  s_8890d4b95e34e3::t_779e129a351c26 158-159,170-171,253-267,453-476,911,920-963
+finpilot/wc_reward.py
+  s_42de5b1ff44c70::t_c338fa322e30f9 15,28,30,90,108-109,127,152,161,254-259,270,286,293,652-658,782-789,791-793,795,797,827-833,835-847,881,947-952,978-982,1020-1026
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "324dbbe8b585f00a51fe01957ce8d22951c6d922",
+  "prompts": {},
+  "sessions": {
+    "s_42de5b1ff44c70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a268aa-8147-7a02-92b0-8a6f0a63456c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_8890d4b95e34e3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26899-fb48-71a1-8c94-63f55ae072f1",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
