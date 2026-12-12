@@ -1,0 +1,21 @@
+finpilot/build_rft.py
+  s_90187632925fe0::t_f8b46abd760450 24-30,57-71,117-138,142-143,148-150,157,160,162,179-183,186-189,195-198,214-217,219-220
+finpilot/test_build_rft.py
+  s_90187632925fe0::t_1086e59b913ef3 10,36-39,60-70,72,79,81-83,93-94,96,98-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9dbd2127c0a3705f68615e592b92ef982f4c8d3e",
+  "prompts": {},
+  "sessions": {
+    "s_90187632925fe0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f88d5c96-f1b3-4529-88cc-baf98a9f0a99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
