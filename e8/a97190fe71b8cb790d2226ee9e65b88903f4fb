@@ -1,0 +1,76 @@
+finpilot/README.md
+  h_0e3d6b6eb02b89 82
+finpilot/build_v6.py
+  h_0e3d6b6eb02b89 1-557
+finpilot/build_v7.py
+  h_0e3d6b6eb02b89 1-1875
+finpilot/build_v8_dept.py
+  h_0e3d6b6eb02b89 1-1916
+finpilot/compare_v5_eval.py
+  h_0e3d6b6eb02b89 19-31,90-95,97-98,103-114,127,139-143,184,240,244-247,267,282
+finpilot/eval_agent.py
+  h_0e3d6b6eb02b89 1303,1363,1372-1374,1383
+finpilot/fintools.py
+  h_0e3d6b6eb02b89 862-867,870,873-875,879-892
+finpilot/hf_train_v5.sh
+  h_0e3d6b6eb02b89 4,6-7,10,13-14,47-49,55,88,101,113-115,132-133
+finpilot/hf_train_v6.sh
+  h_0e3d6b6eb02b89 1-141
+finpilot/modal_app.py
+  h_0e3d6b6eb02b89 45-47,55,237,243-244,446,484-486,505
+finpilot/modal_train_cont.py
+  h_0e3d6b6eb02b89 1-219
+finpilot/public_eval.py
+  h_0e3d6b6eb02b89 360-364,370,404-405,408-418,421,424,427-439,442-444,470-472,518-524,534-535,557-574
+finpilot/public_eval_api.py
+  h_0e3d6b6eb02b89 4,6-7,16-20,26-29,39-42,70-137,139-151,154-164,167-168,176-178,192-202,204-207,214-217,220-225,230-232,236-237,239-244,246,251-253,257-296,298-313,323-347
+finpilot/public_eval_vllm.py
+  h_0e3d6b6eb02b89 19
+finpilot/recipe_pin.py
+  h_0e3d6b6eb02b89 1-89
+finpilot/sft-v5.yaml
+  h_0e3d6b6eb02b89 10,12-13,16,53
+finpilot/sources/__init__.py
+  h_0e3d6b6eb02b89 1
+finpilot/sources/nemotron_finance.py
+  h_0e3d6b6eb02b89 1-573
+finpilot/test_build_v6.py
+  h_0e3d6b6eb02b89 1-152
+finpilot/test_build_v7.py
+  h_0e3d6b6eb02b89 1-903
+finpilot/test_build_v8_dept.py
+  h_0e3d6b6eb02b89 1-636
+finpilot/test_compare_v5_eval.py
+  h_0e3d6b6eb02b89 1-52
+finpilot/test_eval_agent.py
+  h_0e3d6b6eb02b89 377
+finpilot/test_fintools.py
+  h_0e3d6b6eb02b89 7,302-384
+finpilot/test_modal_app.py
+  h_0e3d6b6eb02b89 6,82-103,127
+finpilot/test_modal_train_cont.py
+  h_0e3d6b6eb02b89 1-142
+finpilot/test_public_eval.py
+  h_0e3d6b6eb02b89 16,22,285-342,435-437
+finpilot/test_public_eval_api_tools.py
+  h_0e3d6b6eb02b89 1-1071
+finpilot/test_recipe_pin.py
+  h_0e3d6b6eb02b89 1-171
+finpilot/train_v6.py
+  h_0e3d6b6eb02b89 1-94
+finpilot/v5_eval_bootstrap.sh
+  h_0e3d6b6eb02b89 12-18
+finpilot/v5_eval_export.sh
+  h_0e3d6b6eb02b89 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e8a97190fe71b8cb790d2226ee9e65b88903f4fb",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
