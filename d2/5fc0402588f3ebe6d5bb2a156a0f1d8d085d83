@@ -1,0 +1,21 @@
+finpilot/soup.py
+  s_0445ef01a571fb::t_0d0e1f6df59d22 1-125
+finpilot/test_soup.py
+  s_0445ef01a571fb::t_8169d24283f8a6 1-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d25fc0402588f3ebe6d5bb2a156a0f1d8d085d83",
+  "prompts": {},
+  "sessions": {
+    "s_0445ef01a571fb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1e7d0ea4-6f5b-463d-948e-f14422847699",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
