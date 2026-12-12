@@ -1,0 +1,23 @@
+finpilot/test_wc_evidence.py
+  s_1b8313a08db32f::t_64a87dccc9b341 1-96
+finpilot/wc_evidence.py
+  s_1b8313a08db32f::t_af4ed7aaa9a3dd 1-232
+finpilot/wc_evidence_stats.py
+  s_1b8313a08db32f::t_01c073a900e28b 1-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3622e5529251ac61b4c6a441011cd1710ef94132",
+  "prompts": {},
+  "sessions": {
+    "s_1b8313a08db32f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26976-4dd0-7fa0-813d-eb021fc97b8f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
