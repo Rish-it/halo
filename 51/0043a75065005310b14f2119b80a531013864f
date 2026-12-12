@@ -1,0 +1,24 @@
+finpilot/modal_rl_rollout.py
+  h_0e3d6b6eb02b89 1-1179
+finpilot/rl_filter.py
+  h_0e3d6b6eb02b89 1-536
+finpilot/rl_prompts.py
+  h_0e3d6b6eb02b89 1-977
+finpilot/test_modal_rl_rollout.py
+  h_0e3d6b6eb02b89 1-829
+finpilot/test_rl_filter.py
+  h_0e3d6b6eb02b89 1-588
+finpilot/test_rl_prompts.py
+  h_0e3d6b6eb02b89 1-748
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "510043a75065005310b14f2119b80a531013864f",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
