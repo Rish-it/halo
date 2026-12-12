@@ -1,0 +1,31 @@
+finpilot/public_eval.py
+  s_42de5b1ff44c70::t_d506a2261ebcb0 295-296,308,314-321,339,346-347
+finpilot/rescore_tatqa.py
+  s_8890d4b95e34e3::t_24c429f26611eb 1-83
+finpilot/test_tatqa_f1.py
+  s_8890d4b95e34e3::t_574f713f990d30 1-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0d6211d98544450aa0cfdda9b8df424907b2f87e",
+  "prompts": {},
+  "sessions": {
+    "s_42de5b1ff44c70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a268aa-8147-7a02-92b0-8a6f0a63456c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_8890d4b95e34e3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26899-fb48-71a1-8c94-63f55ae072f1",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
