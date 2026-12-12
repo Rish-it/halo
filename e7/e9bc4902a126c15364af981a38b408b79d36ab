@@ -1,0 +1,16 @@
+finpilot/rl_wc_filter.py
+  h_0e3d6b6eb02b89 1-568
+finpilot/test_rl_wc_filter.py
+  h_0e3d6b6eb02b89 1-329
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e7e9bc4902a126c15364af981a38b408b79d36ab",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
