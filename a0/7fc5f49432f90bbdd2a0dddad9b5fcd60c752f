@@ -1,0 +1,21 @@
+competition/SUBMISSION.md
+  s_436ed863dc4a40::t_baa7883319feb0 14-16,35-37
+competition/submission.yaml
+  s_436ed863dc4a40::t_a5435dac9c3c48 68,171-173,222-225,232-233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a07fc5f49432f90bbdd2a0dddad9b5fcd60c752f",
+  "prompts": {},
+  "sessions": {
+    "s_436ed863dc4a40": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ad522739-7b4a-4acd-82c1-a124e476d554",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
