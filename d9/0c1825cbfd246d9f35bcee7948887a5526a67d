@@ -1,0 +1,35 @@
+finpilot/modal_eval_n11.py
+  s_93df19c3037498::t_e626dee301d784 1-316
+finpilot/peer_eval.py
+  s_93df19c3037498::t_795271b74b8144 1-812
+finpilot/peer_recompute.py
+  s_bcbd9a69d0f164::t_341e06ab6ebb28 1,28-34,176,216-219,246,307-309,332,334,336,380-383,449,451-452,456
+finpilot/test_modal_eval_n11.py
+  s_93df19c3037498::t_c29a4253b5c05b 1-732
+finpilot/test_peer_recompute.py
+  s_bcbd9a69d0f164::t_763be1157a3207 5,9-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d90c1825cbfd246d9f35bcee7948887a5526a67d",
+  "prompts": {},
+  "sessions": {
+    "s_93df19c3037498": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26a32-170e-74f2-8899-ac8fcd3dcedd",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_bcbd9a69d0f164": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a32-170e-74f2-8899-ac8fcd3dcedd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
