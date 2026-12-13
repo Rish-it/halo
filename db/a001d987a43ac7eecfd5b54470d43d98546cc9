@@ -1,0 +1,20 @@
+finpilot/fintools_us.py
+  h_0e3d6b6eb02b89 3,32-50,120-281,327-388,390-402
+finpilot/gen_global_us_tax.py
+  h_0e3d6b6eb02b89 1-767
+finpilot/test_fintools_us.py
+  h_0e3d6b6eb02b89 1-70
+ops/reports/D5-us-tax.md
+  h_0e3d6b6eb02b89 1-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dba001d987a43ac7eecfd5b54470d43d98546cc9",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
