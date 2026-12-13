@@ -1,0 +1,33 @@
+finpilot/expert_lora.py
+  s_e16543fdfcee59::t_8ffbacc49f41c3 1-58
+finpilot/modal_expert.py
+  s_3afb27a43237f2::t_1040b674336802 1-168
+finpilot/test_expert_lora.py
+  s_3afb27a43237f2::t_094d5ee5ab3b34 1-33
+finpilot/train_v6.py
+  s_3afb27a43237f2::t_8d012961103a10 44,55-56,75-84,89-92,98-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dc792f14ee70238b8cf6db7ba6689cf5e11e0f58",
+  "prompts": {},
+  "sessions": {
+    "s_3afb27a43237f2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26a32-0b08-7d82-83a7-eae046ba7427",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_e16543fdfcee59": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a32-0b08-7d82-83a7-eae046ba7427",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
