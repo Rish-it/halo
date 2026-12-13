@@ -1,0 +1,21 @@
+ops/reports/E3-offline-rl.md
+  s_8fc324d8b43461::t_8f42eb7012dd3a 1-50
+ops/research/E3-offline-rl.md
+  s_8fc324d8b43461::t_62e480e6b053d6 1-365
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "593040ca28828b75c7ed2069dfa6aea24fc2dd07",
+  "prompts": {},
+  "sessions": {
+    "s_8fc324d8b43461": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26a8c-1c98-7342-949f-760e870add5a",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
