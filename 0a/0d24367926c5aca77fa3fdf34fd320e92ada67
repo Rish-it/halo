@@ -1,0 +1,19 @@
+ops/reports/E1-factory-audit.md
+  s_2696fafaa3ae54::t_698b380a264e19 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0a0d24367926c5aca77fa3fdf34fd320e92ada67",
+  "prompts": {},
+  "sessions": {
+    "s_2696fafaa3ae54": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a8c-1c98-7342-949f-760e870add5a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
