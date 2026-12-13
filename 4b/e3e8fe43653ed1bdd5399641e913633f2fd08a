@@ -1,0 +1,18 @@
+finpilot/gen_r63_prompts.py
+  h_0e3d6b6eb02b89 1-988
+finpilot/test_r63_prompts.py
+  h_0e3d6b6eb02b89 1-74
+ops/reports/R63-rl-prompts.md
+  h_0e3d6b6eb02b89 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4be3e8fe43653ed1bdd5399641e913633f2fd08a",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
