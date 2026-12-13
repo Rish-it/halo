@@ -1,0 +1,14 @@
+competition/RELEASE.md
+  h_0e3d6b6eb02b89 41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "edf4e65e470e574d40b9a3ddb861ab53e7d61c78",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
