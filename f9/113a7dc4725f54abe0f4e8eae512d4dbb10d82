@@ -1,0 +1,19 @@
+ops/research/R60-openrouter-models.md
+  s_3afb27a43237f2::t_d91c50fde87658 1-224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f9113a7dc4725f54abe0f4e8eae512d4dbb10d82",
+  "prompts": {},
+  "sessions": {
+    "s_3afb27a43237f2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26a32-0b08-7d82-83a7-eae046ba7427",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
