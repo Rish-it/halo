@@ -1,0 +1,14 @@
+ops/research/R53-bfcl-tooluse.md
+  h_0e3d6b6eb02b89 1-272
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "eb6bb070fe7ecee4f326faf7ff934c4e578a26dc",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
