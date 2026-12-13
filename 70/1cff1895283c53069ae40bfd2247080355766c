@@ -1,0 +1,19 @@
+finpilot/build_global_v1.py
+  s_a37d6bbb7f9657::t_4df9becb4cc276 1-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "701cff1895283c53069ae40bfd2247080355766c",
+  "prompts": {},
+  "sessions": {
+    "s_a37d6bbb7f9657": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26b9c-f60c-7a40-81fd-d71c3c156185",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
