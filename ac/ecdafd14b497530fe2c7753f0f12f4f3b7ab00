@@ -1,0 +1,22 @@
+finpilot/fintools.py
+  h_0e3d6b6eb02b89 18,22,858
+finpilot/fintools_loans.py
+  h_0e3d6b6eb02b89 1-284
+finpilot/gen_global_loans.py
+  h_0e3d6b6eb02b89 1-625
+finpilot/test_fintools_loans.py
+  h_0e3d6b6eb02b89 1-62
+ops/reports/D2-core-loans.md
+  h_0e3d6b6eb02b89 1-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "acecdafd14b497530fe2c7753f0f12f4f3b7ab00",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
