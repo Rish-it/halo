@@ -175,7 +175,7 @@ finetune:
       --data "$inputs/eval.jsonl" --out "${FINPILOT_EVAL_OUT:-/tmp/finpilot-india.jsonl}" \
       --overwrite --thinking off --batch-size 16
   eval_data: "finpilot/gen_data.py (India-200, original training exclusions, evaluation seed 3)"
-  post: "https://x.com/iRishit_sharma/status/2132179153076277397"
+  post: "https://x.com/iRishit_sharma/status/2132179148370268382"
 
 # ------------------------------------------------------------------------------------------------------------
 # 6. Best-use tracks                                                               (anything in partner_tracks)

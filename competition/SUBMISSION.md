@@ -6,7 +6,7 @@ Built on Inkling-2-Mini by Thinking Machines Lab
 
 [FinPilot v7](https://huggingface.co/Rishh00/finpilot-inkling-2-mini-sft-v7) uses the [rebuild bundle](https://huggingface.co/datasets/Rishh00/finpilot-sft-v7-data). FinPilot code is licensed under Apache-2.0. The bundle excludes FinTabNet tables and derived report rows.
 
-**Track** `ft-inkling` · **Model** `thinkingmachines/Inkling-2-Mini` · **Planned public branch** `work` (unpublished)
+**Track** `ft-inkling` · **Model** `thinkingmachines/Inkling-2-Mini` · **Public branch** `work`
 
 **Partner tracks (all 7)** `modal`, `baseten`, `nebius`, `openrouter`, `firecrawl`, `lovable`, `white-circle`. See [Platforms used](RELEASE.md#platforms-used) for measured usage and non-track platforms (Hugging Face Jobs H200 incl. v7 + N48 full $8.86 + N49 $5.72 and Hub hosting, Daytona CPU sandboxes, Mistral teacher API, Tavily and Linkup source discovery, and coding agents OpenAI Codex, Anthropic Claude, Google Gemini via agy, and Meta Muse).
 
