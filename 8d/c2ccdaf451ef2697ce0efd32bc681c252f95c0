@@ -1,0 +1,14 @@
+ops/research/R58-evals-peers.md
+  h_0e3d6b6eb02b89 1-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8dc2ccdaf451ef2697ce0efd32bc681c252f95c0",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
