@@ -1,0 +1,14 @@
+ops/reports/W2b-lovable-site.md
+  h_0e3d6b6eb02b89 1-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fd0262901efad9e95171252c5f4b94f93edc9577",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
