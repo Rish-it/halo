@@ -1,0 +1,29 @@
+finpilot/peer_recompute.py
+  s_466ff7506c1819::t_991784980dd6f7 169-180,187,195,350-356
+finpilot/test_peer_recompute.py
+  s_3e35d352081bae::t_767cb4504dd8c7 5,9-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d7ac6a7ad679e5cf980d648130ef4facc98cc74e",
+  "prompts": {},
+  "sessions": {
+    "s_3e35d352081bae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a9c-c34b-76f2-ae81-a3b8f875a5a6",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_466ff7506c1819": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a6f-c74a-74e1-b385-cbf3e511536d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
