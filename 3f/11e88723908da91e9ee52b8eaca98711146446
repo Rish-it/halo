@@ -1,0 +1,14 @@
+ops/research/R43-halo-e2e.md
+  h_0e3d6b6eb02b89 1-460
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3f11e88723908da91e9ee52b8eaca98711146446",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
