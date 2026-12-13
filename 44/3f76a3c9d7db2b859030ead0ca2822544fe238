@@ -1,0 +1,21 @@
+ops/reports/E10-synthesis.md
+  s_8fc324d8b43461::t_a18efc1b13ba36 1-29
+ops/research/E10-synthesis.md
+  s_8fc324d8b43461::t_e647f691f51fe0 1-366
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "443f76a3c9d7db2b859030ead0ca2822544fe238",
+  "prompts": {},
+  "sessions": {
+    "s_8fc324d8b43461": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26a8c-1c98-7342-949f-760e870add5a",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
