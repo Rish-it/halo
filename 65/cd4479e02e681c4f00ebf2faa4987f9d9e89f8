@@ -1,0 +1,29 @@
+finpilot/advice_pairs.py
+  s_80175b5e93bdcd::t_a06441b1c38467 1-207
+finpilot/test_advice_pairs.py
+  s_4252f765cfc977::t_890c8763ccdf01 1-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "65cd4479e02e681c4f00ebf2faa4987f9d9e89f8",
+  "prompts": {},
+  "sessions": {
+    "s_4252f765cfc977": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a269be-5b80-78d3-8b92-8868b5189a70",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_80175b5e93bdcd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a269be-5b80-78d3-8b92-8868b5189a70",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
