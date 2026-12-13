@@ -1,0 +1,37 @@
+finpilot/hf_india_repeats.sh
+  s_b70fc48b0d7d75::t_bd9dc329bf95b4 1-117
+finpilot/india_repeats.py
+  s_ba12e06bca0ae4::t_08210bc9d107eb 1-107
+finpilot/prompt_candidates.py
+  s_b70fc48b0d7d75::t_eac4f0e29397d3 1-84
+finpilot/prompt_selection.py
+  s_b70fc48b0d7d75::t_f5901a7ed01fbc 1-159
+finpilot/test_india_repeats.py
+  s_b70fc48b0d7d75::t_93feed9b4584d4 1-34
+finpilot/test_prompt_candidates.py
+  s_b70fc48b0d7d75::t_548edf6d9787d0 1-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "47012aba82d4a9b9de7235eb7804ee00f4f85b21",
+  "prompts": {},
+  "sessions": {
+    "s_b70fc48b0d7d75": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26979-a5f3-7192-92d7-2feece05031d",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_ba12e06bca0ae4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26979-a5f3-7192-92d7-2feece05031d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
