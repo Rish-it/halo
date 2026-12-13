@@ -1,0 +1,25 @@
+competition/RELEASE.md
+  s_771d019bb226f6::t_b17b6e7f689866 17
+competition/cards/dataset.md
+  s_771d019bb226f6::t_faa3b18cccbdeb 21
+competition/cards/model.md
+  s_771d019bb226f6::t_43d3687a292d57 17,27-41
+competition/cards/trajectories.md
+  s_771d019bb226f6::t_e75d07d506685b 16,22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6245e82fb8960be4967dd59523ade14ef84a8d4b",
+  "prompts": {},
+  "sessions": {
+    "s_771d019bb226f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a27032-cbd2-7340-9c40-3fd51a9302e5",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
