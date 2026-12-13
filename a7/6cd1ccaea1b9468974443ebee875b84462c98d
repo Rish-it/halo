@@ -1,0 +1,19 @@
+data/d16/tvm/gen_d16a.py
+  s_15ffbc62f99505::t_54e1d51d5be3f4 1-434
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a76cd1ccaea1b9468974443ebee875b84462c98d",
+  "prompts": {},
+  "sessions": {
+    "s_15ffbc62f99505": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26f4c-e49d-71b0-bae3-357848855028",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
