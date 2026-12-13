@@ -1,0 +1,57 @@
+finpilot/modal_v2.py
+  s_a37d6bbb7f9657::t_4befa3ab80d614 1-200
+finpilot/modal_v2_eval.py
+  s_a37d6bbb7f9657::t_30e640a8d3e544 1-210
+finpilot/modal_v2_load.py
+  s_c529dd02e26d91::t_e59e97e079b71d 1-47
+finpilot/test_v2.py
+  s_6cd4ddbb649a98::t_9a1f1aca96207c 1-344
+finpilot/train_v2.py
+  s_a37d6bbb7f9657::t_71d56f3fe5b83d 1-183
+finpilot/v2_engine.sh
+  s_a37d6bbb7f9657::t_2588a9691d370d 1-37
+finpilot/v2_eval.sh
+  s_c529dd02e26d91::t_c18474b423aaed 1-156
+finpilot/v2_export.py
+  s_6cd4ddbb649a98::t_f01fefbb79e94b 1-198
+finpilot/v2_launch.sh
+  s_c529dd02e26d91::t_2745745751812e 1-81
+finpilot/v2_load_smoke.sh
+  s_6cd4ddbb649a98::t_acd57da96afe66 1-47
+finpilot/v2_probe.py
+  s_a37d6bbb7f9657::t_abb1cc7154059d 1-96
+finpilot/v2_recipe.py
+  s_a37d6bbb7f9657::t_329ae0aca696ac 1-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f5048783ef333a6661a3b6abf54bbcfd60c54ce6",
+  "prompts": {},
+  "sessions": {
+    "s_6cd4ddbb649a98": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26bc0-f3c2-7190-a802-215caf2a52db",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_a37d6bbb7f9657": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26b9c-f60c-7a40-81fd-d71c3c156185",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_c529dd02e26d91": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bc0-f3c2-7190-a802-215caf2a52db",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
