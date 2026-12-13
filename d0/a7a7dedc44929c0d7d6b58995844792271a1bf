@@ -1,0 +1,16 @@
+finpilot/gen_d10_ask_abstain.py
+  h_0e3d6b6eb02b89 1-1129
+ops/reports/D10-ask-abstain.md
+  h_0e3d6b6eb02b89 1-170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d0a7a7dedc44929c0d7d6b58995844792271a1bf",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
