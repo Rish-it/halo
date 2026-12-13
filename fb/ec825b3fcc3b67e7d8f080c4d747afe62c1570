@@ -1,0 +1,18 @@
+competition/RELEASE.md
+  h_0e3d6b6eb02b89 11,15-16,19-20
+competition/SUBMISSION.md
+  h_0e3d6b6eb02b89 17
+competition/submission.yaml
+  h_0e3d6b6eb02b89 36,75,87-90,92,174,215,223,239,271
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fbec825b3fcc3b67e7d8f080c4d747afe62c1570",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
