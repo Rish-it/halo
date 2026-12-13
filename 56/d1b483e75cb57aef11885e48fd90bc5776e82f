@@ -1,0 +1,35 @@
+finpilot/hf_smpo_wc.sh
+  s_466ff7506c1819::t_0f3f8af1f1543f 1-155
+finpilot/modal_rl_smpo.py
+  s_3b90f14920ad8b::t_686b8e0ec1d74c 1-1057
+finpilot/smpo_guard.py
+  s_466ff7506c1819::t_cc1bfc2ed3340c 1-57
+finpilot/test_smpo_guard.py
+  s_466ff7506c1819::t_cb593ac135dacb 1-67
+finpilot/train_smpo_wc.py
+  s_466ff7506c1819::t_8b561ca3ea7bf1 1-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "56d1b483e75cb57aef11885e48fd90bc5776e82f",
+  "prompts": {},
+  "sessions": {
+    "s_3b90f14920ad8b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26a6f-c74a-74e1-b385-cbf3e511536d",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_466ff7506c1819": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a6f-c74a-74e1-b385-cbf3e511536d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
