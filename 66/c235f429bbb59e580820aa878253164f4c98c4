@@ -1,0 +1,29 @@
+finpilot/test_gen_multiturn.py
+  s_91e7f67fd23297::t_14d6572e1aec3e 1-82
+ops/reports/D15-multiturn.md
+  s_9141ed697cbfb5::t_cb9ca1edb481f9 1-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "66c235f429bbb59e580820aa878253164f4c98c4",
+  "prompts": {},
+  "sessions": {
+    "s_9141ed697cbfb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26b9c-f60c-7a40-81fd-d71c3c156185",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_91e7f67fd23297": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26b9d-0134-7250-b36c-164b7c4ebba8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
