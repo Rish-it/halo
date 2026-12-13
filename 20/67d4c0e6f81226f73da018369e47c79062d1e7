@@ -1,0 +1,19 @@
+ops/reports/W1-site-global.md
+  s_91e7f67fd23297::t_1cd3ee1fc38d24 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2067d4c0e6f81226f73da018369e47c79062d1e7",
+  "prompts": {},
+  "sessions": {
+    "s_91e7f67fd23297": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26b9d-0134-7250-b36c-164b7c4ebba8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
