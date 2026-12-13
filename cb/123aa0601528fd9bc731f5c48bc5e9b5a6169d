@@ -1,0 +1,41 @@
+finpilot/teacher_free.py
+  s_1adbaa3b425684::t_e121cd03c305ae 1-132
+finpilot/teacher_pairs.py
+  s_957019d191d728::t_d4fb922e97e82d 1-693
+finpilot/teacher_requests.py
+  s_1adbaa3b425684::t_ba740960801d45 1-113
+finpilot/test_teacher_pairs.py
+  s_52b6ce710d39d3::t_95f3104f509a5e 1-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cb123aa0601528fd9bc731f5c48bc5e9b5a6169d",
+  "prompts": {},
+  "sessions": {
+    "s_1adbaa3b425684": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26a6c-aeeb-7521-bb45-80969951e611",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_52b6ce710d39d3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a6c-aeeb-7521-bb45-80969951e611",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_957019d191d728": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26a2e-f507-7f62-8bed-c1b120eda61e",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
