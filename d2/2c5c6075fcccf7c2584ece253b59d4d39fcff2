@@ -1,0 +1,19 @@
+finpilot/gen_d11_paraphrase.py
+  s_275be85cecc03f::t_12e69830eacb7d 1-340
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d22c5c6075fcccf7c2584ece253b59d4d39fcff2",
+  "prompts": {},
+  "sessions": {
+    "s_275be85cecc03f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26bc0-f3c7-7433-a136-93def2a4536a",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
