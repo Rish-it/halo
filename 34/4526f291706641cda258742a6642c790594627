@@ -1,0 +1,29 @@
+README.md
+  s_b4489a868759dc::t_b97b644dc3e611 23-43
+competition/make-public.sh
+  s_a41931ce1b1692::t_3461b0f7b5e164 1-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "344526f291706641cda258742a6642c790594627",
+  "prompts": {},
+  "sessions": {
+    "s_a41931ce1b1692": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26fb2-c73e-7fa0-9697-17df10005174",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_b4489a868759dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fb2-c73e-7fa0-9697-17df10005174",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
