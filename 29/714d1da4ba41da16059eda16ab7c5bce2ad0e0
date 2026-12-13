@@ -1,0 +1,23 @@
+finpilot/modal_train_cont.py
+  s_2734cc59337cd5::t_012df2e1f6bc03 50-60,107-109,122-123,165-173,181-183,196,227-228,233,237-246,257-260,265
+finpilot/test_modal_train_cont.py
+  s_2734cc59337cd5::t_187d37876b6fe3 151-159
+finpilot/train_v6.py
+  s_2734cc59337cd5::t_72a2453145d179 6,45-89,105-122,137-139,147-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "29714d1da4ba41da16059eda16ab7c5bce2ad0e0",
+  "prompts": {},
+  "sessions": {
+    "s_2734cc59337cd5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26b5b-5646-7130-a539-cd1b87c4ec6e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
