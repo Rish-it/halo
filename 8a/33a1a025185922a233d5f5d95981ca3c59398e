@@ -1,0 +1,35 @@
+finpilot/build_union.py
+  s_f618d0f9ed311e::t_346b864bce4681 1-93
+finpilot/modal_union.py
+  s_8df58a29f10ff6::t_8183644041606c 1-155
+finpilot/pack_union.py
+  s_f618d0f9ed311e::t_49492b6b2b5405 1-83
+finpilot/test_union.py
+  s_8df58a29f10ff6::t_d9060806ac6158 1-40
+finpilot/train_union.py
+  s_f618d0f9ed311e::t_b15e04a381dc58 1-149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8a33a1a025185922a233d5f5d95981ca3c59398e",
+  "prompts": {},
+  "sessions": {
+    "s_8df58a29f10ff6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26b5b-515f-7c63-9730-c63d4d30c262",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_f618d0f9ed311e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26b5b-515f-7c63-9730-c63d4d30c262",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
