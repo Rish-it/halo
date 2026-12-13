@@ -1,0 +1,14 @@
+ops/reports/V1-data-verify.md
+  h_0e3d6b6eb02b89 1-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5cb52b585006ddde3eb66d25df70a2f8e7e20d2e",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
