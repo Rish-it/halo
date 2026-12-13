@@ -1,0 +1,14 @@
+finpilot/build_public_ingest.py
+  h_0e3d6b6eb02b89 1-1069
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8c6bf0a06c36fa68959f0e953b201a20be44c8c9",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
