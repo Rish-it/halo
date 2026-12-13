@@ -1,0 +1,21 @@
+finpilot/merge_adapters.py
+  s_59594d5fb89fe3::t_b77eb03c4d0bbd 1-56
+finpilot/test_merge_adapters.py
+  s_59594d5fb89fe3::t_01635ae573a1c2 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1083664470b5bab60de5e11952deb693cd01c405",
+  "prompts": {},
+  "sessions": {
+    "s_59594d5fb89fe3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26ade-64de-77c0-841f-12881a11c889",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
