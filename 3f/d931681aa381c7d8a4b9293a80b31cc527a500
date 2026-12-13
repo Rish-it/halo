@@ -1,0 +1,21 @@
+ops/reports/E5-finance-sota.md
+  s_2696fafaa3ae54::t_79e7f316925726 1-28
+ops/research/E5-finance-sota.md
+  s_2696fafaa3ae54::t_423b9875788398 1-296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3fd931681aa381c7d8a4b9293a80b31cc527a500",
+  "prompts": {},
+  "sessions": {
+    "s_2696fafaa3ae54": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a8c-1c98-7342-949f-760e870add5a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
