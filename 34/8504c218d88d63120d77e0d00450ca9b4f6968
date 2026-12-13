@@ -1,0 +1,21 @@
+finpilot/d16_gate.py
+  s_88d79dfcd8c59d::t_9bc16751331500 1-179
+finpilot/test_d16_gate.py
+  s_88d79dfcd8c59d::t_9fef7415bd8c18 1-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "348504c218d88d63120d77e0d00450ca9b4f6968",
+  "prompts": {},
+  "sessions": {
+    "s_88d79dfcd8c59d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26f53-c617-79b1-a75d-25081813b6e5",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
