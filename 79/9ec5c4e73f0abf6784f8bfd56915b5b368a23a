@@ -1,0 +1,29 @@
+data/d16/d16c-eu-vat/audit_d16c.py
+  s_b88aa1a9530a57::t_de40000a5d3880 1-105
+data/d16/d16c-eu-vat/gen_d16c.py
+  s_436ed863dc4a40::t_b396da54810147 1-193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "799ec5c4e73f0abf6784f8bfd56915b5b368a23a",
+  "prompts": {},
+  "sessions": {
+    "s_436ed863dc4a40": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ad522739-7b4a-4acd-82c1-a124e476d554",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_b88aa1a9530a57": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f53-c617-79b1-a75d-25081813b6e5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
