@@ -1,0 +1,21 @@
+finpilot/rl_filter.py
+  s_07e6a3c4f04b39::t_6292515377fa0b 14,19,24-48,52,70-114,116-130,142-143,171-181,190,194-195,198-201,222-226,228-229,252-259,263,288-297,374
+finpilot/test_rl_filter.py
+  s_07e6a3c4f04b39::t_a34c4f8f2ffab4 114,136,183-215,233,237,242-302,336-337,488-490,519-536
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dd69bd154754d18ac7e0e70b7f08c5785d0306bf",
+  "prompts": {},
+  "sessions": {
+    "s_07e6a3c4f04b39": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26892-8956-7513-b1b5-21403d9b4f7c",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
