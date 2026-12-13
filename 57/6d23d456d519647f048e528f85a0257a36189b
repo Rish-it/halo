@@ -1,0 +1,18 @@
+finpilot/gen_core_tvm.py
+  h_0e3d6b6eb02b89 1-1093
+finpilot/test_core_tvm.py
+  h_0e3d6b6eb02b89 1-42
+ops/reports/core-tvm.md
+  h_0e3d6b6eb02b89 1-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "576d23d456d519647f048e528f85a0257a36189b",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
