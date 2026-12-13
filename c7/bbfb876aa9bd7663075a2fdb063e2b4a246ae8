@@ -1,0 +1,18 @@
+finpilot/fintools_euuk.py
+  h_0e3d6b6eb02b89 1-168
+finpilot/gen_euuk_data.py
+  h_0e3d6b6eb02b89 1-732
+ops/reports/d7-eu-uk.md
+  h_0e3d6b6eb02b89 1-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c7bbfb876aa9bd7663075a2fdb063e2b4a246ae8",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
