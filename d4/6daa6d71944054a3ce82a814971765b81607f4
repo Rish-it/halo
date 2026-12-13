@@ -1,0 +1,21 @@
+ops/reports/E8-hparams-merging.md
+  s_8fc324d8b43461::t_4bd4afc4fd1c8b 1-56
+ops/research/E8-hparams-merging.md
+  s_8fc324d8b43461::t_8f8a34640eda4e 1-504
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d46daa6d71944054a3ce82a814971765b81607f4",
+  "prompts": {},
+  "sessions": {
+    "s_8fc324d8b43461": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26a8c-1c98-7342-949f-760e870add5a",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
