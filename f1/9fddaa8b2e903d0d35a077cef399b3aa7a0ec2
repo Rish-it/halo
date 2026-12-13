@@ -1,0 +1,28 @@
+finpilot/fintools_global.py
+  h_0e3d6b6eb02b89 1-232
+finpilot/gen_core_extra.py
+  h_0e3d6b6eb02b89 1-109
+finpilot/gen_core_extra2.py
+  h_0e3d6b6eb02b89 1-172
+finpilot/gen_core_extra3.py
+  h_0e3d6b6eb02b89 1-117
+finpilot/gen_global_data.py
+  h_0e3d6b6eb02b89 1-736
+finpilot/merge_global.py
+  h_0e3d6b6eb02b89 1-407
+finpilot/test_fintools_global.py
+  h_0e3d6b6eb02b89 1-103
+ops/reports/G2-global-data.md
+  h_0e3d6b6eb02b89 1-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f19fddaa8b2e903d0d35a077cef399b3aa7a0ec2",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
