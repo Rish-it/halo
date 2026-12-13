@@ -1,0 +1,19 @@
+ops/reports/N25-review.md
+  s_b70fc48b0d7d75::t_8386b9521b36d6 1-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b53317bce0fc42ec3ffa71b9683d0974d6c4ab72",
+  "prompts": {},
+  "sessions": {
+    "s_b70fc48b0d7d75": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26979-a5f3-7192-92d7-2feece05031d",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
