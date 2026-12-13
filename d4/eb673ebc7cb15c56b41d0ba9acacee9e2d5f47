@@ -1,0 +1,37 @@
+finpilot/serve/README.md
+  s_64eb0d9761cf31::t_b9ccfe8a63a877 1-153
+finpilot/serve/baseten/config.yaml
+  s_64eb0d9761cf31::t_07ad533e92fc5d 1-69
+finpilot/serve/baseten/deploy_baseten.sh
+  s_64eb0d9761cf31::t_069662252f0cc7 1-102
+finpilot/serve/baseten/set_warm.sh
+  s_64eb0d9761cf31::t_71a946f6038be3 1-30
+finpilot/serve/modal_app.py
+  s_64eb0d9761cf31::t_308b268d46e865 1-183
+finpilot/serve/prepare_adapter.sh
+  s_64eb0d9761cf31::t_e629ed147d4ad0 1-48
+finpilot/serve/serve_args.py
+  s_64eb0d9761cf31::t_baedf67ec79694 1-113
+finpilot/serve/smoke_toolcall.py
+  s_64eb0d9761cf31::t_1acdaacd5a04f6 1-162
+finpilot/serve/test_serve_offline.py
+  s_64eb0d9761cf31::t_90e50125eada92 1-211
+ops/reports/INF1-model-serving.md
+  s_64eb0d9761cf31::t_f6c6bb47545ecf 1-151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d4eb673ebc7cb15c56b41d0ba9acacee9e2d5f47",
+  "prompts": {},
+  "sessions": {
+    "s_64eb0d9761cf31": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26d9b-c506-7af3-974b-dffaeb2fcf41",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
