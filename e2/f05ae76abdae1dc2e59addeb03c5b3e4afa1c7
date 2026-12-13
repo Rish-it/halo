@@ -1,0 +1,21 @@
+finpilot/build_d13.py
+  s_275be85cecc03f::t_fb90f0ee03b610 1-897
+ops/reports/D13-nemotron.md
+  s_275be85cecc03f::t_0f46e83a769e41 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e2f05ae76abdae1dc2e59addeb03c5b3e4afa1c7",
+  "prompts": {},
+  "sessions": {
+    "s_275be85cecc03f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26bc0-f3c7-7433-a136-93def2a4536a",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
