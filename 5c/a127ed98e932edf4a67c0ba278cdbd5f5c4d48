@@ -1,0 +1,43 @@
+finpilot/agent_hosting/Dockerfile
+  s_64eb0d9761cf31::t_3ba396fa0ce871 1-22
+finpilot/agent_hosting/__init__.py
+  s_64eb0d9761cf31::t_edf01495c88591 1-11
+finpilot/agent_hosting/deploy_hf_space.sh
+  s_64eb0d9761cf31::t_ca77094873aae7 1-47
+finpilot/agent_hosting/deploy_modal.sh
+  s_64eb0d9761cf31::t_6186bb79a2f759 1-16
+finpilot/agent_hosting/gateway.py
+  s_64eb0d9761cf31::t_62b51cec843f48 1-282
+finpilot/agent_hosting/modal_app.py
+  s_64eb0d9761cf31::t_05be0b9ce388b4 1-57
+finpilot/agent_hosting/requirements.txt
+  s_64eb0d9761cf31::t_0081cae43d5a83 1-8
+finpilot/test_agent_hosting.py
+  s_25793dde858195::t_355eefd20f2936 1-236
+ops/reports/INF2-agent-hosting.md
+  s_64eb0d9761cf31::t_4af887bb352e47 1-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5ca127ed98e932edf4a67c0ba278cdbd5f5c4d48",
+  "prompts": {},
+  "sessions": {
+    "s_25793dde858195": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26d9b-c506-7af3-974b-dffaeb2fcf41",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_64eb0d9761cf31": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26d9b-c506-7af3-974b-dffaeb2fcf41",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
