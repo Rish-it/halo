@@ -1,0 +1,31 @@
+finpilot/modal_n46_eval.py
+  s_275be85cecc03f::t_817ee663734151 1-128
+finpilot/n46_export.sh
+  s_c327d413d68930::t_cbc395f43109b4 1-29
+finpilot/n46_packed.py
+  s_275be85cecc03f::t_2f971a9663a27e 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b69c43225963ed1af956c51e3e5fc854fc71f3d7",
+  "prompts": {},
+  "sessions": {
+    "s_275be85cecc03f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26bc0-f3c7-7433-a136-93def2a4536a",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_c327d413d68930": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26b9d-0134-7250-b36c-164b7c4ebba8",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
