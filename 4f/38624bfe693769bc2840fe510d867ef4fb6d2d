@@ -1,0 +1,14 @@
+ops/research/R54-finance-reasoning.md
+  h_0e3d6b6eb02b89 1-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4f38624bfe693769bc2840fe510d867ef4fb6d2d",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
