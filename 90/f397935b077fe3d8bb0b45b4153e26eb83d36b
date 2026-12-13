@@ -1,0 +1,14 @@
+ops/reports/W3-playground.md
+  h_0e3d6b6eb02b89 1-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "90f397935b077fe3d8bb0b45b4153e26eb83d36b",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
