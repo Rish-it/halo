@@ -1,0 +1,21 @@
+finpilot/source_audit.py
+  s_e430198ee27b9d::t_02c136f5def36d 1-175
+finpilot/test_source_audit.py
+  s_e430198ee27b9d::t_21aceca9b5136f 1-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aa35f488b7454dd3f21178f86e2ef004731cd34d",
+  "prompts": {},
+  "sessions": {
+    "s_e430198ee27b9d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26a2f-137b-73b2-ab88-7fa4ba99fbb6",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
