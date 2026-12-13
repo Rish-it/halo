@@ -1,0 +1,14 @@
+finpilot/gen_d16a2.py
+  h_0e3d6b6eb02b89 1-387
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2d9985d011dbabd46bcb72dfcae8c53b61608da5",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
