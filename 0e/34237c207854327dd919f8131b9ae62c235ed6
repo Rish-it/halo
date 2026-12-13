@@ -1,0 +1,35 @@
+finpilot/n48_cpu.sh
+  s_93f09c6e13f828::t_e3d44dcfa15eac 1-24
+finpilot/n48_engine.sh
+  s_93f09c6e13f828::t_e142cf94762971 1-50
+finpilot/n48_eval.sh
+  s_93f09c6e13f828::t_81d32aaea5655b 1-158
+finpilot/n48_export.sh
+  s_93f09c6e13f828::t_2a570cf9cc1cdd 1-10
+finpilot/n48_launch.sh
+  s_93f09c6e13f828::t_06ce9bdee7e487 1-108
+finpilot/n48_stage.py
+  s_93f09c6e13f828::t_f323ac337942f7 1-72
+finpilot/test_n48.py
+  s_93f09c6e13f828::t_50d98888b93994 1-93
+finpilot/train_n48.py
+  s_93f09c6e13f828::t_a898fca067e058 1-200
+finpilot/v2_probe.py
+  s_93f09c6e13f828::t_c851cad78c4df7 1-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0e34237c207854327dd919f8131b9ae62c235ed6",
+  "prompts": {},
+  "sessions": {
+    "s_93f09c6e13f828": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26f51-399a-7ee1-9813-518b1dc33c21",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
