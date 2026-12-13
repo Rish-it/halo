@@ -1,0 +1,16 @@
+finpilot/build_d4_statements.py
+  h_0e3d6b6eb02b89 1-712
+ops/reports/D4-statements.md
+  h_0e3d6b6eb02b89 1-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "656228010d542b463b2327a1c07a10d438827e22",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
