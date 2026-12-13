@@ -1,0 +1,43 @@
+finpilot/modal_n46.py
+  s_91e7f67fd23297::t_165d65b148119e 1-115
+finpilot/n46_global.py
+  s_0102b5b5f1e5d1::t_d92551a7c695ee 1-37
+finpilot/test_n46.py
+  s_c327d413d68930::t_80dcfee7014f93 1-57
+finpilot/train_n46.py
+  s_91e7f67fd23297::t_80d8607ab372d4 1-162
+finpilot/v2_probe.py
+  s_91e7f67fd23297::t_c5de7287915d5a 1-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c86ac5b7582425175b34fba079e32e8854fd5514",
+  "prompts": {},
+  "sessions": {
+    "s_0102b5b5f1e5d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bc0-f3c7-7433-a136-93def2a4536a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_91e7f67fd23297": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26b9d-0134-7250-b36c-164b7c4ebba8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_c327d413d68930": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26b9d-0134-7250-b36c-164b7c4ebba8",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
