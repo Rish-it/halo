@@ -1,0 +1,14 @@
+data/d16/d16b-us-uk-rows/gen_d16b.py
+  h_0e3d6b6eb02b89 1-191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "57640b565d510f8d392213584154c7b7b1f5d4b7",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
