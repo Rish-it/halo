@@ -1,0 +1,27 @@
+finpilot/LICENSE
+  s_b9fd82a6f58d8c::t_7d0d49463e31d9 1-201
+finpilot/eval_agent.py
+  s_b9fd82a6f58d8c::t_6729afb5357a47 583-618,623,625-631,668-669,694,1257,1259-1267,1295,1344-1348,1385-1386,1409,1447
+finpilot/gen_data.py
+  s_b9fd82a6f58d8c::t_3a46210cb05ebf 1216-1220,1222-1223,1238
+finpilot/test_eval_agent.py
+  s_b9fd82a6f58d8c::t_9e61175d27c01a 3-4,7-8,94-99,106,274-279,321-326,406-435,529-534,646-769
+finpilot/train_v6.py
+  s_b9fd82a6f58d8c::t_aa5ed2acd356b8 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c1062bc36f29af9b3b768c5b76602349f8546900",
+  "prompts": {},
+  "sessions": {
+    "s_b9fd82a6f58d8c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26bde-5ffb-7ab1-a6ad-c1c532fe0d29",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
