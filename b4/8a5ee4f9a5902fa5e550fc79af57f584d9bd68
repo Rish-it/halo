@@ -1,0 +1,18 @@
+finpilot/gen_locale_numbers.py
+  h_0e3d6b6eb02b89 1-493
+finpilot/test_gen_locale_numbers.py
+  h_0e3d6b6eb02b89 1-47
+ops/reports/D12-locale-numbers.md
+  h_0e3d6b6eb02b89 1-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b48a5ee4f9a5902fa5e550fc79af57f584d9bd68",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
