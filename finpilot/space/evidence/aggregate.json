@@ -1,0 +1,42 @@
+{
+  "source_sha256": "f1387ac1a95a44e5ef32ed6e8252c136578e176790f21847cf0af5e192dc3f53",
+  "india_batch_16": {
+    "source": "Modal H200, 2026-12-12, app ap-YO55XiwdNLPhFscfn05DX6",
+    "items_per_arm": 200,
+    "base_correct": 166,
+    "v7_correct": 200
+  },
+  "fresh": {
+    "status": "ok",
+    "seed": 9131,
+    "rows": {
+      "all pooled": {
+        "n": 254,
+        "base_passed": 124,
+        "candidate_passed": 214,
+        "fixed": 93,
+        "broken": 3
+      }
+    }
+  },
+  "bfcl": {
+    "summary": {
+      "bfcl": {
+        "passed": 1240,
+        "n": 1390
+      }
+    }
+  },
+  "departments": {
+    "source_sha256": "a749055cbc06ca08c8a0f38cb114de434c85707700ab9c08a0b2fde95507eee0",
+    "summary": {
+      "by_kind": {
+        "ask": {
+          "items": 24,
+          "correct": 12,
+          "accuracy": 0.5
+        }
+      }
+    }
+  }
+}

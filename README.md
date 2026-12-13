@@ -1,3 +1,11 @@
+# FinPilot v7 for the White Circle Halo Competition
+
+Built on Inkling-2-Mini by Thinking Machines Lab
+
+We trained the adapter with Halo 1.3.0. With greedy decoding at batch 16, the FinPilot agent passed 200/200 India items versus 166/200 for the base model in each of three runs on the same questions. See the [full evaluation command](competition/SUBMISSION.md#how-to-reproduce-v7) and [additional results](competition/RELEASE.md#evaluation).
+
+[FinPilot v7](https://huggingface.co/Rishh00/finpilot-inkling-2-mini-sft-v7) uses the [rebuild bundle](https://huggingface.co/datasets/Rishh00/finpilot-sft-v7-data). FinPilot code is licensed under Apache-2.0. The bundle excludes FinTabNet tables and derived report rows.
+
 <p align="center">
     <img src="/logo.png" height="100" alt="Halo logo: a white ring on black">
     <h3 align="center">Halo Competition</h3>
@@ -19,6 +27,27 @@
 The `competition` branch of [Halo](https://github.com/whitecircle/halo) is where every Halo Competition participant starts. It is Halo 1.3.0 plus the `competition/` folder: the setup script, the submission manifest, a one-page description of your submission and `relaxed_repeats.py`, which measures a few rows with long launches at 2 repeats per side and previews any row at 1 or 2.
 
 The [Competition Terms](https://whitecircle.com/halo/competition/terms.md) are the rules that bind.
+
+## FinPilot v7 quick evaluation
+
+See the [release notes](competition/RELEASE.md) for licensing and exclusions. The quick check regenerates India-200 locally and verifies its hash before selecting the first complete batch in file order. It needs no training dataset.
+
+Run in the Halo 1.3.0 Hopper image on one H200. Leave `FINPILOT_ADAPTER` unset for v7 or export `FINPILOT_ADAPTER=""` for base. Use a different `FINPILOT_EVAL_OUT` path for each run to retain outputs. The adapter must be publicly readable for a token-free run.
+
+```bash
+inputs="$(mktemp -d /tmp/finpilot-india.XXXXXX)" &&
+python3 finpilot/gen_data.py --split train --n 2400 --seed 1 --original-train-sampling --out "$inputs/train.jsonl" &&
+python3 finpilot/gen_data.py --split eval --n 200 --seed 3 --out "$inputs/eval.jsonl" &&
+echo "84e00f46bb0a8a42d7ffbf7e421955801ea623679b64ad6b612ada746e7b492e  $inputs/eval.jsonl" | sha256sum -c - &&
+PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True HF_HUB_DISABLE_IMPLICIT_TOKEN=1 python3 -m finpilot.eval_agent --model thinkingmachines/Inkling-2-Mini \
+  --adapter "${FINPILOT_ADAPTER-Rishh00/finpilot-inkling-2-mini-sft-v7}" \
+  --data "$inputs/eval.jsonl" --out "${FINPILOT_EVAL_OUT:-/tmp/finpilot-india.jsonl}" \
+  --overwrite --thinking off --batch-size 16 --limit 16
+```
+
+**Measured on one H200.** With weights already staged, the slowest full 200-question run took 1,846.4 seconds for base and 1,324.4 seconds for v7. Remove `--limit 16` to run the full evaluation.
+
+**Estimated for the quick check.** Three greedy runs per model on the first 16 questions should take about 17.5 minutes total with staged weights. This uses the slowest measured per-item rates and allows 50 seconds per launch for startup. We verified scoring by CPU replay only. GPU time for the subset and cold downloads remains unmeasured. This check cannot reproduce the full score or establish results across three sampling seeds.
 
 ## Dates
 

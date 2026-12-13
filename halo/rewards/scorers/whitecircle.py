@@ -19,6 +19,7 @@ from halo.rewards.scorers.base import Scorer, ScoreResult
 from halo.rewards.terms import CHECKLIST_FLAG_CONFIDENCE, View, WhiteCircleTerm
 
 if TYPE_CHECKING:
+    from httpx2 import AsyncClient
     from whitecircle import AsyncWhiteCircle
     from whitecircle.types import Event, EventResult
 
@@ -251,17 +252,19 @@ def _resolve_pacer(region: str, api_key: str) -> _EventPacer:
 
 class WhiteCircleScorer(Scorer):
     """One request per sample, so no completion is checked against another's conversation; a conversation over
-    :data:`MAX_EVENTS_PER_REQUEST` events goes in consecutive requests under one ``external_session_id``. The key is
-    read from :data:`API_KEY_VARIABLE` when the client is built and lives only in the SDK client."""
+    :data:`MAX_EVENTS_PER_REQUEST` events goes in consecutive requests under one ``external_session_id``. The SDK
+    uses the supplied credential or reads :data:`API_KEY_VARIABLE` when the client is built."""
 
     term_type = WhiteCircleTerm
     term: WhiteCircleTerm
     _client: AsyncWhiteCircle | None
 
-    def __init__(self, term: WhiteCircleTerm):
+    def __init__(self, term: WhiteCircleTerm, *, api_key: str | None = None, http_client: AsyncClient | None = None):
         super().__init__(term)
         self._wc = require_whitecircle()
-        self._pacer = _resolve_pacer(term.region, _api_key())
+        self._http_client = http_client
+        self._supplied_key = api_key
+        self._pacer = _resolve_pacer(term.region, api_key or _api_key())
 
     @property
     def metric_keys(self) -> tuple[str, ...]:
@@ -353,11 +356,12 @@ class WhiteCircleScorer(Scorer):
     def _connect(self) -> AsyncWhiteCircle:
         if self._client is None:
             self._client = self._wc.AsyncWhiteCircle(
-                api_key=_api_key(),
+                api_key=self._supplied_key or _api_key(),
                 environment_id=self.term.environment_id,
                 region=self.term.region,
                 timeout=self.term.request_timeout,
                 max_retries=self.term.max_retries,
+                **({"http_client": self._http_client} if self._http_client is not None else {}),
             )
         return self._client
 

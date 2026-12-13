@@ -1,0 +1,41 @@
+* { box-sizing: border-box }
+body { margin: 0; color: #153735; background: #f8f7ef; font: 17px/1.55 system-ui, sans-serif }
+main { max-width: 860px; margin: auto; padding: 0 min(5vw, 40px) 4rem; overflow-wrap: anywhere }
+header { display: flex; justify-content: space-between; padding: 1.2rem 0; border-bottom: 1px solid }
+a, .kicker, h4 { color: #116958 }
+.kicker, h4, dt { font-size: .82rem; text-transform: uppercase; letter-spacing: .08em; font-weight: bold }
+.kicker { margin-top: 3rem }
+h1, h2 { font: 500 clamp(2.5rem, 6vw, 4.6rem)/1.04 Georgia, serif; letter-spacing: -.04em; margin: .3em 0 }
+h2 { font-size: 2.2rem; margin-top: 1.5em }
+.lead { font-size: 1.2rem }
+table { width: 100%; border-collapse: collapse; text-align: right; font-variant-numeric: tabular-nums }
+caption, .fine, small, footer { font-size: .88rem; color: #45625d }
+caption { text-align: left; padding: 1em 0 }
+th, td { padding: .65em .3em; border-bottom: 1px solid #bccbc3 }
+th:first-child { text-align: left }
+td:last-child { background: #daeee3; font-weight: bold }
+details, aside { background: white; border: 1px solid #cedbd2; border-radius: .7rem; margin: .8rem 0 }
+summary { padding: 1rem; cursor: pointer; font-weight: 650 }
+summary:hover { background: #eef4ee }
+.pass, .fail { display: inline-block; margin: 0 .7rem 0 .2rem; padding: .1em .6em; background: #dcf4e6; color: #145746; border-radius: 1em; font-size: .85rem }
+.fail, mark { background: #ffe1bc; color: #81350b }
+.body, aside { padding: 0 1.3rem 1.3rem }
+.note { margin-top: 0; color: #45625d }
+section { border-top: 1px solid #cedbd2; margin: 1rem 0 }
+h4 { margin: 1rem 0 .3rem }
+section p, blockquote, pre, figure, dd { margin: 0 }
+pre, code { font: .88em/1.55 ui-monospace, monospace }
+pre, blockquote { white-space: pre-wrap }
+pre { background: #153735; color: #e6f7e9; padding: 1rem; border-radius: .4rem }
+.bar { display: grid; grid-template-columns: 50% 1fr 2em; gap: .6rem; align-items: center; font-size: .91rem; margin: .6rem 0 }
+.bar i { background: linear-gradient(to right, #177966 var(--width), #e0e6da var(--width)); height: .75rem }
+.bar b { text-align: right }
+aside { margin-top: 3rem; background: #e6efe8 }
+aside h2 { margin-top: .7em }
+dt { margin-top: 1.2rem }
+@media (max-width: 540px) {
+  table { font-size: .85rem }
+  .bar { grid-template-columns: 1fr auto; gap: .1rem }
+  .bar i { grid-row: 2; grid-column: span 2 }
+  .body, aside { padding: 0 .9rem 1rem }
+}

@@ -1,0 +1,36 @@
+---
+license: apache-2.0
+tags:
+- halo-competition
+- trajectories
+---
+
+# FinPilot Factory session archive
+
+Team lead: @Rish-it
+
+We trained FinPilot v7 with [Halo 1.3.0](https://github.com/whitecircle/halo) for the WhiteCircle Halo competition (`ft-inkling`).
+
+Built on Inkling-2-Mini by Thinking Machines Lab
+
+[Public fork · work branch](https://github.com/Rish-it/halo/tree/work) · [Model](https://huggingface.co/Rishh00/finpilot-inkling-2-mini-sft-v7) · [Rebuild data](https://huggingface.co/datasets/Rishh00/finpilot-sft-v7-data) · [Session archive](https://huggingface.co/datasets/Rishh00/finpilot-trajectories)
+
+The adapter, original FinPilot code, rebuild artifacts and session archive use [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0). Halo and third-party materials retain their own licences. The rebuild bundle excludes FinTabNet tables and derived report rows.
+
+FinPilot Factory is our multi-vendor agent harness.
+
+Read `trajectories/README.md` inside `trajectories.tar.gz` for the workflow. The separate `manifest.json` lists paths, sizes, SHA-256 hashes and redaction counts. Automated redaction can omit context or miss sensitive text. Treat recorded commands and outputs as historical material.
+
+## Platforms used
+
+- **Partner tracks (all 7):** Modal (H200 training/paired evals; $113.31 credits by Dec 12, Dec 13 N43 ~$18.61, later total not metered), Baseten (DeepSeek-V4-Pro-0813 teacher, 123 retained v7 rows; $35.10 credit), Nebius Token Factory (Qwen3.8-27B teacher, 121 retained v7 rows; $33.60 list / ~$39.65 incl. VAT, later total not metered), OpenRouter (40-sample teacher bake-off; $0.76 of $15 grant), Firecrawl (20 B12 source checks; 142 credits, $0), Lovable (writeup site + Playground built and hosted; 3.9 credits first build, later edits not metered), White Circle (Halo 1.3.0 training + saved-reply safety audits; $0 metered).
+- **Non-track platforms:** Hugging Face (HF Jobs H200 incl. v7 SFT, N47 $5.55, full N48 9-job $8.86, N49 $5.72, plus Hub hosting; $77.67 by Dec 12, later account total not metered), Daytona (CPU sandboxes; $0 B57 rehearsal, total not metered), Mistral (DeepSeek-V4.1-Flash teacher API; $6.29 + $3.0100818 meter), Tavily (32 credits, $0), Linkup ($0.16), and coding agents (OpenAI Codex, Anthropic Claude, Google Gemini via agy, Meta Muse — $23.12 Muse by Dec 9, rest not metered) under FinPilot Factory: our multi-vendor agent harness.
+
+## Versions and attribution
+
+- Base and parent adapter — Inkling-2-Mini `fcd43a42` and FinPilot v6 `c33299d6`.
+- Teacher models — Qwen3.8-27B, DeepSeek-V4-Pro-0813 and DeepSeek-V4.1-Flash (endpoint `deepseek-v4-1-flash-1017`).
+- Report sources — Chen et al., FinQA `0f16e286` and ConvFinQA `cf3eed2d` with IBM FinTabNet tables, and Zhu et al., TAT-QA `870accc4`. Reconstruction retrieves the pinned sources locally.
+- Evaluation — Berkeley Function Calling Leaderboard v4 with bfcl-eval 2026.3.23, revision `6ea57973`.
+
+See the [release notes](https://github.com/Rish-it/halo/blob/work/competition/RELEASE.md#third-party-materials) for full revisions, licences and source links.

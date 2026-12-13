@@ -1,0 +1,53 @@
+# FinPilot SFT v5: LoRA r16 on Inkling-2-Mini's text attention, the frozen SFT v2 settings over the v5 dataset.
+# One command from the repo root, in the Halo Hopper image: bash finpilot/train_v5.sh <published v5 directory>
+
+# --- Model ---
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+model_revision: fcd43a4241eb71e9f56f5f4d4bb125438cc613d9
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- LoRA (r16/alpha32 and completion-only masking pinned at the v5/v6 effective values, not inherited) ---
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+train_on_completions_only: true
+
+# --- Dataset (written by build_v5.py; stdlib-JSON string columns keep each call's arguments exact) ---
+dataset:
+- finpilot/data/v5/dataset
+conversation_field: messages
+tools_field: tools
+reasoning_effort_field: reasoning_effort
+assistant_message_template: "<|message_model|>"
+test_size: null
+dataset_num_proc: 8
+
+# --- Sequence ---
+packing: true
+max_length: 8192
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer, LR and seed ---
+learning_rate: 1.0e-04
+lr_scheduler_type: cosine
+warmup_steps: 10
+num_train_epochs: 1.0
+seed: 34
+data_seed: 34
+
+# --- Checkpointing & eval ---
+output_dir: checkpoints/sft-v5
+save_total_limit: 2
+save_strategy: epoch
+eval_strategy: steps
+eval_steps: 25
+logging_steps: 1
+report_to: none
+enable_efficiency_metrics: true

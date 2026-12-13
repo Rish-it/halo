@@ -1,0 +1,41 @@
+[
+  {
+    "job": "ap-YO55XiwdNLPhFscfn05DX6",
+    "base": {
+      "file_sha256": "28150426b398bc1536923540d2282af6fd4288f00b9bdcfa2569b236526fdf04",
+      "items_sha256": "fd303f766f3c5c16468fa4220962b58d8833f0b2779da99c7e9bab30835b0182",
+      "correct": 166
+    },
+    "v7": {
+      "file_sha256": "21ea9ddfd4ac91219f8f3a7445e0f8c56a209a4cc9c204304d48edc40b505fed",
+      "items_sha256": "46c0add80319b7816c59713201b39560cfef18e4bc7a188f99c4a3655f7f2597",
+      "correct": 200
+    }
+  },
+  {
+    "job": "6b1d14f683f78225c4a0befb",
+    "base": {
+      "file_sha256": "0971c75488e676e9be66df3b28e8a0550deb3da42c0b97cb17577b73b285754b",
+      "items_sha256": "fd303f766f3c5c16468fa4220962b58d8833f0b2779da99c7e9bab30835b0182",
+      "correct": 166
+    },
+    "v7": {
+      "file_sha256": "c5e1f9de04b0f9655e1857cb1397ee84120338784c3ea532f1ecd04a64993e8c",
+      "items_sha256": "46c0add80319b7816c59713201b39560cfef18e4bc7a188f99c4a3655f7f2597",
+      "correct": 200
+    }
+  },
+  {
+    "job": "6b1d210e83f78225c4a0e00f",
+    "base": {
+      "file_sha256": "b2a257702c45c131a1e47d4f74b2d0e4e067e14777e315fe683b08944ecd2768",
+      "items_sha256": "fd303f766f3c5c16468fa4220962b58d8833f0b2779da99c7e9bab30835b0182",
+      "correct": 166
+    },
+    "v7": {
+      "file_sha256": "5c0d65101218b176d5f900df31357a955b316430519b858fa35c797b8a90b394",
+      "items_sha256": "46c0add80319b7816c59713201b39560cfef18e4bc7a188f99c4a3655f7f2597",
+      "correct": 200
+    }
+  }
+]

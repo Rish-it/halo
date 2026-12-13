@@ -1,0 +1,163 @@
+{
+  "source_sha256": "a749055cbc06ca08c8a0f38cb114de434c85707700ab9c08a0b2fde95507eee0",
+  "settings": {
+    "checkpoint": "v7"
+  },
+  "complete": true,
+  "summary": {
+    "items_with_error": 0,
+    "by_kind": {
+      "ask": {
+        "items": 24,
+        "correct": 12,
+        "accuracy": 0.5
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "dept-personal_tax-36",
+      "tool": null,
+      "calls": [
+        {
+          "turn": 0,
+          "name": "hra_exemption",
+          "args": {
+            "basic_annual": 1400000,
+            "city": "Mumbai",
+            "hra_received_annual": 800000,
+            "rent_paid_annual": 840000
+          }
+        }
+      ],
+      "log": [
+        {
+          "turn": 0,
+          "answer": "Your exempt HRA is **₹7,00,000**, leaving ₹1,00,000 taxable. This is the lowest of: actual HRA ₹8,00,000, rent minus 10% of basic ₹7,00,000, and 50% of basic ₹7,00,000 (Mumbai is a metro city).",
+          "gold": {},
+          "num_ok": {},
+          "choice_ok": true,
+          "tool_rounds": 1,
+          "correct": false,
+          "tool_call_valid": true,
+          "called_tool": true,
+          "call_format_valid": true,
+          "final_number_correct": false,
+          "truncated": false,
+          "expected_action": "ask",
+          "used_expected_tool": false,
+          "verified_tool_output": false
+        }
+      ],
+      "department": "personal_tax",
+      "kind": "ask",
+      "candidate_fingerprint": "594c6fa6563ea664116c8cf2765fbed3c50f5f47722b32ad824f3acada9b2288"
+    },
+    {
+      "id": "dept-personal_tax-37",
+      "tool": null,
+      "calls": [
+        {
+          "turn": 0,
+          "name": "equity_capital_gains",
+          "args": {
+            "buy_value": 600000,
+            "holding_months": 13,
+            "sell_value": 850000
+          }
+        }
+      ],
+      "log": [
+        {
+          "turn": 0,
+          "answer": "Capital gains tax including cess: ₹16,250.",
+          "gold": {},
+          "num_ok": {},
+          "choice_ok": true,
+          "tool_rounds": 1,
+          "correct": false,
+          "tool_call_valid": true,
+          "called_tool": true,
+          "call_format_valid": true,
+          "final_number_correct": false,
+          "truncated": false,
+          "expected_action": "ask",
+          "used_expected_tool": false,
+          "verified_tool_output": false
+        }
+      ],
+      "department": "personal_tax",
+      "kind": "ask",
+      "candidate_fingerprint": "d716e25d04c2b399c894f6086c9733f2c977a9b53c91146a05b5745b4b3bdeac"
+    },
+    {
+      "id": "dept-accounting-0",
+      "tool": "gross_margin",
+      "calls": [
+        {
+          "turn": 0,
+          "name": "gross_margin",
+          "args": {
+            "cogs": 220960000000,
+            "revenue": 416161000000
+          }
+        },
+        {
+          "turn": 1,
+          "name": "ratio",
+          "args": {
+            "denominator": 416161000000,
+            "numerator": 220960000000
+          }
+        }
+      ],
+      "log": [
+        {
+          "turn": 0,
+          "answer": "Gross profit is $195,201,000,000 and gross margin is 46.91%.",
+          "gold": {
+            "gross_margin_pct": 46.90516410716045
+          },
+          "num_ok": {
+            "gross_margin_pct": true
+          },
+          "choice_ok": true,
+          "tool_rounds": 1,
+          "correct": true,
+          "tool_call_valid": true,
+          "called_tool": true,
+          "call_format_valid": true,
+          "final_number_correct": true,
+          "truncated": false,
+          "expected_action": "call",
+          "used_expected_tool": true,
+          "verified_tool_output": true
+        },
+        {
+          "turn": 1,
+          "answer": "COGS is 53.09% of revenue.",
+          "gold": {
+            "percent": 53.094835892839555
+          },
+          "num_ok": {
+            "percent": true
+          },
+          "choice_ok": true,
+          "tool_rounds": 1,
+          "correct": true,
+          "tool_call_valid": true,
+          "called_tool": true,
+          "call_format_valid": true,
+          "final_number_correct": true,
+          "truncated": false,
+          "expected_action": "call",
+          "used_expected_tool": true,
+          "verified_tool_output": true
+        }
+      ],
+      "department": "accounting",
+      "kind": "call",
+      "candidate_fingerprint": "b081587440fc6b134a85a6fef6bdc90ec2693dea8a1cbd27a9533c8ae94f3d8d"
+    }
+  ]
+}

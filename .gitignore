@@ -114,3 +114,6 @@ keys/
 
 # Halo Competition: raw agent sessions stay out of git; the manifest says where the redacted archive goes
 /trajectories/
+
+# B28b assembly inputs (teacher samples) stay out of git
+/b28-inputs/

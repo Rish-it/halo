@@ -1,0 +1,13 @@
+data/*
+!data/v5/
+data/v5/*
+!data/v5/CARD.md
+!data/b28/
+data/b28/*
+!data/b28/distill.jsonl
+!data/b28/manifest.json
+!data/b37/
+data/b37/*
+!data/b37/nocall.jsonl
+!data/b37/probe.jsonl
+!data/b37/manifest.json

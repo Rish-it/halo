@@ -23,28 +23,34 @@ schema: 1
 #   optimization    opt-<model>   make Halo train that model faster or with less memory
 #   post-training   ft-<model>    post-train that model with Halo so it gets better at something useful
 # The models: gpt-oss, gemma, mistral, inkling, nemotron, hf, meta.
-track: ""
+track: "ft-inkling"
 
 # Best-use tracks this project also enters, one per partner platform you used:
 #   modal, baseten, nebius (Token Factory), openrouter, firecrawl, lovable, white-circle
 # They aren't separate projects. Each is judged on its own.
-partner_tracks: []
+partner_tracks: ["modal", "baseten", "nebius", "openrouter", "firecrawl", "lovable", "white-circle"]
 
 # One line naming what you did, for example "Fused MoE router removes two host syncs per layer".
-title: ""
-
-# What you changed, where, and why it is better. Anyone can read it once you push this file to your public fork.
-description: ""
+title: "FinPilot: INR-formatted tool calling and financial report reasoning on Inkling-2-Mini (SFT v7)"
+description: >-
+  SFT v7 (Rishh00/finpilot-inkling-2-mini-sft-v7) is the selected release checkpoint.
+  We coordinate coding and review through “FinPilot Factory: our multi-vendor agent harness”.
+  Our training pipeline on Halo handles job launches, checkpoint probes, adapter export and evaluation.
+  Halo’s trainer uses attention LoRA SFT to teach Indian personal-finance tool use, financial-report
+  reasoning and when to abstain. SFT v7 continues v6 for 150 steps at a peak learning rate of
+  3e-5 on 5,708 rows, including 1,600 synthetic function-calling rows and 4,108 replay rows.
+  Each of three paired India-200 batch-16 runs scored 200/200 for v7 and 166/200 for the base model.
 
 # The commit of whitecircle/halo's competition branch that your work starts from: 40 lowercase hex
 # characters. It has to be a Halo commit, not one of your own. setup.sh fills it in. Everything between it
 # and the submitted commit is your submission.
-base_commit: ""
+base_commit: "4a6c0a60420262c1da8de11b32277a0d1bc1581b"
 
 # ------------------------------------------------------------------------------------------------------------
 # 2. How we run it                                                                              (every track)
 # ------------------------------------------------------------------------------------------------------------
-# We run this from a clean checkout on the public Halo image, on a single node, and compare with what you
+# We run this from a clean checkout on the public Halo image for the release of base_commit,
+# on a single node, and compare with what you
 # report in section 3. Apart from retraining and evaluating a model, the whole rerun has 30 minutes. In that
 # time your command runs at least twice on the base commit and twice on yours, so keep it to a few minutes.
 # The same command runs on the base commit, so use only scripts and config keys that exist there: Halo refuses
@@ -54,11 +60,19 @@ base_commit: ""
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: ""       # ONE command that reproduces your result
-  config: ""        # path of the configuration it uses, if any
-  gpus: 1           # GPUs it needs, 1 to 8, on one node
-  hardware: ""      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: null     # how long the command takes on that hardware
+  command: |-
+    inputs="$(mktemp -d /tmp/finpilot-india.XXXXXX)" &&
+    python3 finpilot/gen_data.py --split train --n 2400 --seed 1 --original-train-sampling --out "$inputs/train.jsonl" &&
+    python3 finpilot/gen_data.py --split eval --n 200 --seed 3 --out "$inputs/eval.jsonl" &&
+    echo "84e00f46bb0a8a42d7ffbf7e421955801ea623679b64ad6b612ada746e7b492e  $inputs/eval.jsonl" | sha256sum -c - &&
+    PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True HF_HUB_DISABLE_IMPLICIT_TOKEN=1 python3 -m finpilot.eval_agent --model thinkingmachines/Inkling-2-Mini \
+      --adapter "${FINPILOT_ADAPTER-Rishh00/finpilot-inkling-2-mini-sft-v7}" \
+      --data "$inputs/eval.jsonl" --out "${FINPILOT_EVAL_OUT:-/tmp/finpilot-india.jsonl}" \
+      --overwrite --thinking off --batch-size 16
+  config: ""
+  gpus: 1
+  hardware: "H200"
+  minutes: 25     # Measured v7 batch-16 arm 1,274.7 s with inputs staged; see notes.
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -68,18 +82,44 @@ run:
 # and the same data. With a reference row, python scripts/benchmarks/reference/compare.py run measures both,
 # and compare.py report prints the block for this section (README, "Measuring an optimization").
 result:
-  metric: ""        # what you measured, for example "tokens per second per GPU" or "task success"
-  unit: ""
-  baseline: null    # headline number WITHOUT your change (base commit, or the base model)
-  value: null       # the same WITH it
-  repeats: null     # how many times you measured each side. At least 3.
-  seed: null
-  conditions: ""    # anything else that fixes the measurement: batch size, context length, sampling settings
-  # Every point you measured, slowdowns included, and every point your category requires. A submission that
-  # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
-  # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
-  # and 128k.
-  points: []        # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
+  metric: "India-200 item accuracy"
+  unit: "%"
+  baseline: 83.0   # Paired base mean over three runs (166/200 in each run)
+  value: 100.0      # SFT v7 mean over three runs (200/200 in each run)
+  repeats: 3    # Three paired greedy evaluations of one checkpoint (N29)
+  seed: 34       # SFT v7 training seed
+  conditions: >-
+    Selected checkpoint is SFT v7. Headline values are the mean over the three paired runs below. All supplemental points describe v7 only. Three paired H200 evaluations on December 12, 2026 used Modal (ap-YO55XiwdNLPhFscfn05DX6)
+    and HF Jobs (6b1d14f683f78225c4a0befb and 6b1d210e83f78225c4a0e00f). All used Halo Hopper 1.3.0, greedy decoding, thinking off,
+    batch size 16 and a 1,024-token generation cap. Base revision
+    fcd43a4241eb71e9f56f5f4d4bb125438cc613d9. SFT v7 used training seed 34.
+    The supplemental BFCL and finance runs used greedy decoding on one H200 and the
+    Halo vLLM image at sha256:32b9c4ef43570bf342f979e51d1117df16c634713e8d3021097e896911c9c542.
+    Supplemental points are counts of correct items, with suite sizes in the labels.
+    The BFCL baseline 919/1,390 is unpaired: B39/B40 rescore of saved base replies with the same official scorer.
+    Dec 13 base-model G1, packed and departments reruns timed out without a valid score, so those points keep a null baseline;
+    the combined finance-without-tools diagnostic is the one lane that completed in the Dec 13 packed job (base 362 truncated turns vs 0 for v7).
+  points:
+    - {label: "India-200, batch 16 (Modal, Dec 12, 200 items)", baseline: 166, value: 200}
+    - {label: "India-200, batch 16 (HF Jobs 6b1d14f6, 200 items)", baseline: 166, value: 200}
+    - {label: "India-200, batch 16 (HF Jobs 6b1d210e, 200 items)", baseline: 166, value: 200}
+    - {label: "India-200, batch 8 (Hugging Face Jobs, Dec 11, 200 items)", baseline: null, value: 199}
+    - {label: "Fresh seed 9131 pooled (Modal, Dec 11, 254 items)", baseline: 124, value: 214}
+    - {label: "Fresh India, seed 9131 (24 items)", baseline: 17, value: 24}
+    - {label: "Fresh BFCL, seed 9131 (150 items)", baseline: 96, value: 135}
+    - {label: "Fresh FinQA, seed 9131 (32 items)", baseline: 0, value: 22}
+    - {label: "Fresh TAT-QA, seed 9131 (32 items)", baseline: 8, value: 19}
+    - {label: "Fresh ConvFinQA, seed 9131 (16 items)", baseline: 3, value: 14}
+    - {label: "BFCL official overall (Modal, Dec 11, 1390 items)", baseline: 919, value: 1240}
+    - {label: "BFCL strict empty-list matches (Modal, Dec 11, 240 irrelevance items)", baseline: null, value: 217}
+    - {label: "FinQA with calculate, diagnostic (Modal, Dec 11, 256 items)", baseline: null, value: 190}
+    - {label: "TAT-QA with calculate, diagnostic (Modal, Dec 11, 256 items)", baseline: null, value: 174}
+    - {label: "ConvFinQA with calculate, diagnostic (Modal, Dec 11, 116 items)", baseline: null, value: 88}
+    - {label: "FinQA without tools, diagnostic (Modal, Dec 11, 256 items)", baseline: null, value: 173}
+    - {label: "TAT-QA without tools, diagnostic (Modal, Dec 11, 256 items)", baseline: null, value: 122}
+    - {label: "ConvFinQA without tools, diagnostic (Modal, Dec 11, 116 items)", baseline: null, value: 85}
+    - {label: "Departments-240 (Modal, Dec 11, 240 items)", baseline: null, value: 221}
+    - {label: "Finance without tools, combined diagnostic (HF Jobs 6b1ed460, Dec 13, 628 items)", baseline: 194, value: 380}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)
@@ -102,17 +142,40 @@ optimization:
 # 5. Post-training tracks                                                                         (ft-* only)
 # ------------------------------------------------------------------------------------------------------------
 finetune:
-  checkpoint: ""        # HuggingFace repo with your checkpoint or adapter. Private while you work;
-                        # make it public for your final submission.
-  recipe: ""            # path of the Halo config you trained with
-  command: ""           # the training command you ran. Its seed goes in result.seed.
-  dataset: ""           # where your FULL training dataset is, on HuggingFace
-  dataset_code: ""      # path of the code that generated it
-  generated_with: []    # models that generated the data, each as "<service>: <model>"
-  eval_command: ""      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
-  eval_data: ""         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
-  post: ""              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
-                        # about what you fine-tuned with Halo, with a link to your writeup
+  checkpoint: "https://huggingface.co/Rishh00/finpilot-inkling-2-mini-sft-v7"
+  recipe: "finpilot/sft-v5.yaml"
+  command: |-
+    scratch="$(mktemp -d /tmp/finpilot-v7.XXXXXX)" &&
+    python3 -c '
+    import sys
+    from pathlib import Path
+    from huggingface_hub import snapshot_download
+
+    root = Path(sys.argv[1])
+    snapshot_download("Rishh00/finpilot-sft-v7-data", repo_type="dataset", local_dir=root / "bundle", token=False)
+    snapshot_download("Rishh00/finpilot-inkling-2-mini-sft-v6", revision="c33299d6b266ed77799d8052fad6b6152fc35860",
+                      local_dir=root / "parent", allow_patterns=["adapter_config.json", "adapter_model.safetensors"],
+                      token=False)
+    snapshot_download("thinkingmachines/Inkling-2-Mini", revision="fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+                      local_dir=root / "base", token=False)
+    ' "$scratch" &&
+    PYTHONPATH="$PWD" python3 finpilot/build_v7.py --rebuild "$scratch/bundle" --src "$scratch/sources" --out "$scratch/data" --download &&
+    FINPILOT_BASE_MODEL="$scratch/base" FINPILOT_CONTINUATION_LR=3e-5 \
+      python3 -m finpilot.train_v6 "$scratch/data" "$scratch/parent" "$scratch/training" 150 3e-5
+  dataset: "https://huggingface.co/datasets/Rishh00/finpilot-sft-v7-data"
+  dataset_code: "finpilot/build_v7.py, finpilot/build_v6.py, finpilot/build_v5.py, finpilot/gen_data.py, finpilot/gen_abstain.py, finpilot/gen_nocall.py"
+  generated_with: ["baseten: deepseek-ai/DeepSeek-V4-Pro-0813", "nebius: Qwen/Qwen3.8-27B", "mistral: deepseek-v4-1-flash-1017"]
+  eval_command: |-
+    inputs="$(mktemp -d /tmp/finpilot-india.XXXXXX)" &&
+    python3 finpilot/gen_data.py --split train --n 2400 --seed 1 --original-train-sampling --out "$inputs/train.jsonl" &&
+    python3 finpilot/gen_data.py --split eval --n 200 --seed 3 --out "$inputs/eval.jsonl" &&
+    echo "84e00f46bb0a8a42d7ffbf7e421955801ea623679b64ad6b612ada746e7b492e  $inputs/eval.jsonl" | sha256sum -c - &&
+    PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True HF_HUB_DISABLE_IMPLICIT_TOKEN=1 python3 -m finpilot.eval_agent --model thinkingmachines/Inkling-2-Mini \
+      --adapter "${FINPILOT_ADAPTER-Rishh00/finpilot-inkling-2-mini-sft-v7}" \
+      --data "$inputs/eval.jsonl" --out "${FINPILOT_EVAL_OUT:-/tmp/finpilot-india.jsonl}" \
+      --overwrite --thinking off --batch-size 16
+  eval_data: "finpilot/gen_data.py (India-200, original training exclusions, evaluation seed 3)"
+  post: "https://x.com/iRishit_sharma/status/2132179153076277397"
 
 # ------------------------------------------------------------------------------------------------------------
 # 6. Best-use tracks                                                               (anything in partner_tracks)
@@ -120,8 +183,34 @@ finetune:
 # Every platform you list must also be in the "Platforms used" section of your writeup: what ran where, how
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
-  used: ""          # which partner platforms you used, and for what
-  url: ""           # where to look at what you built, for example a demo
+  used: >-
+    Modal: ran Halo SFT training, paired India-200 H200 evaluation (1,846.4 s base and 1,274.7 s v7),
+    supplemental BFCL/finance/G1/peer evals, and on-policy sampling ($113.31 account credits used by
+    Dec 12 14:13 IST, $0 charged, LEDGER:3526; Dec 13 N43 scoped ~$18.61 of $25 cap, LEDGER:5837;
+    later account total not metered) for fast single-H200 iteration and paired evaluation.
+    Baseten: ran DeepSeek-V4-Pro-0813 teacher generation supplying 123 retained v7 examples and the N05
+    stream ($35.10 Dec Model API free credit applied by Dec 12, LEDGER:3860) for verified calculator
+    and reasoning traces.
+    Nebius (Token Factory): ran Qwen3.8-27B teacher generation supplying 121 retained v7 examples plus
+    the Qwen stream and N03 smoke ($33.60 list, ~$39.65 incl. VAT, cap hit Dec 12, LEDGER:3502;
+    $0.016158 N03 smoke; account total not metered) for open-weight multi-teacher diversity.
+    OpenRouter: ran a 40-sample B28 teacher bake-off ($0.76 of $15 grant used by Dec 12, LEDGER:3876)
+    for side-by-side teacher selection before full generation.
+    Firecrawl: ran B12 primary-source checks across 20 snapshots plus smoke verifying 43 finance
+    constants (142 credits, $0, LEDGER:12) to ground FY 2026-27 rules in primary pages.
+    Lovable: built and hosted the public writeup site and interactive FinPilot Playground (3.9 credits
+    measured for the first build per CTO-sync:279; later edits not metered) for an open-access writeup
+    and live browser demo.
+    White Circle: provided Halo 1.3.0 for SFT and ran policy audits on saved replies (B52d 571 events,
+    LEDGER:3506; RL-3 171 events, LEDGER:3508; N48 safety scans; flagged personal advice in 10/200 base
+    vs 24/200 v7 India answers and 0 added flags on N48; $0 metered on competition credit; SFT used no
+    policy reward) for training and automated safety auditing.
+    Non-track platforms also used (see competition/RELEASE.md): Hugging Face (Jobs H200 incl. v7 SFT,
+    N47 $5.55, full N48 9-job $8.86, N49 $5.72, plus Hub hosting), Daytona (CPU sandboxes), Mistral
+    (DeepSeek-V4.1-Flash teacher API), Tavily (32 B12 discovery credits, $0) and Linkup (30 discovery
+    searches, $0.16), and coding agents (OpenAI Codex, Anthropic Claude, Google Gemini
+    via agy, Meta Muse) under FinPilot Factory: our multi-vendor agent harness.
+  url: "https://finpilot-money-atlas.lovable.app/"
   video: ""
 
 # ------------------------------------------------------------------------------------------------------------
@@ -138,7 +227,7 @@ partner:
 #   - Before the cutoff, for the judged submission: publish your writeup (below), post on X for a
 #     post-training track (finetune.post), push your final code to your public fork, and make your HuggingFace
 #     model and datasets public. Push nothing after the cutoff, to GitHub or to HuggingFace.
-final_review: false
+final_review: true
 # TRAJECTORIES. Some tracks judge how you worked with coding agents and models. If you used agents and don't
 # submit your trajectories, you're not in those tracks. A submission without trajectories is still judged.
 # Trajectories are the session logs your agents saved while you worked, from your own harness too. Send only
@@ -148,18 +237,60 @@ final_review: false
 #   3. Upload the archive to a Hugging Face repository, public by your final submission, and list its
 #      https://huggingface.co/ address here. An archive under 10 MB can be committed instead: list its path,
 #      for example trajectories.tar.gz.
-trajectories: []
-builds_on: []       # anyone else's published work you reused. You only get credit for what you add on top.
-writeup: ""         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
+trajectories: ["https://huggingface.co/datasets/Rishh00/finpilot-trajectories/resolve/main/trajectories.tar.gz"]
+builds_on:
+  - "thinkingmachines/Inkling-2-Mini fcd43a42 and White Circle Halo 1.3.0"
+  - "FinQA and ConvFinQA by Chen et al., with IBM FinTabNet tables"
+  - "TAT-QA by Zhu et al."
+  - "Berkeley Function Calling Leaderboard v4 dataset and scorer"
+  - "Qwen3.8-27B, DeepSeek-V4.1-Flash and DeepSeek-V4-Pro teacher outputs"
+  - "Global retrain experiments only: Kensho BizBench 0a793f2f and NVIDIA Nemotron SpecializedDomains Finance v1"
+writeup: "https://finpilot-money-atlas.lovable.app/"
                     # without signing in. Required with final_review: true. Keep it online until results
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
                     # a "Platforms used" section.
-artifacts: []       # paths with logs, traces or profiles
-agents: []          # coding agents used: - {name: "Claude Code", model: "..."}
-notes: ""           # free form: anything else the judges should know
-limitations: ""     # free form: where it does not help, what it costs, what you did not test
+artifacts: ["competition/results/v7-evaluation.json", "competition/results/india-repeats.json"]       # paths with logs, traces or profiles
+agents:
+  - {name: "Claude Code", model: "claude-opus-5-5"}
+  - {name: "Claude Code", model: "claude-sonnet-5-5"}
+  - {name: "Codex", model: "gpt-6.2-sol"}
+  - {name: "Codex", model: "gpt-6"}
+  - {name: "Codex", model: "gpt-6.3-astra"}
+  - {name: "Antigravity", model: "gemini-4-hydrogen"}
+  - {name: "Antigravity", model: "gemini-4-neon"}
+  - {name: "Muse", model: "muse-ember-1.1"}
+notes: >-
+  SFT v7 is the selected checkpoint; the checkpoint, training and evaluation fields were updated together.
+  See competition/RELEASE.md for sources and platform usage. With inputs staged, the batch-16 evaluation took 1,846.4 seconds for the base model and
+  1,274.7 seconds for SFT v7. These times exclude cold downloads. The slowest base run exceeded 30 minutes. Adapter SHA-256 values are
+  fd9ae317667cca004220e0b8c2c22582ba81af87c337389589536410c70573ee for raw PEFT weights,
+  f707eefaad3a01b3175540ab79572c98310bb2a97b33cf45df82b839881d4710 for raw PEFT config,
+  and 08ff1b309e21a33f94189c03a8be63ac6e7c4966b3e64242af68d3bad0eb9af1 for CPU-exported vLLM weights.
+  The rebuild verifies continuation data SHA-256
+  87cce021968dd38e3f5aca9dca4cc6cf415b574547d33207b8117c32e841193f.
+limitations: >-
+  All three greedy evaluations reused the same items and one trained checkpoint. Modal used
+  an earlier evaluator with the same greedy path. The HF item traces matched Modal.
+  White Circle flagged personal advice on 10/200 base and 24/200 v7 India replies.
+  Exact and 13-gram checks found no confirmed leaks across seven evaluation sets.
+  Internal SFT validation shared prompts, calculator inputs and reports with training.
+  At batch 8, v6 and v7 each scored 199/200 on India-200, with one item fixed and one
+  broken (exact McNemar p=1.0). The v7 TAT-QA calculate count fell from 184 to 174 relative
+  to a v6 run on a different image build. The finance scores are in-domain diagnostics.
+  The v7 replay audit found 51 overlap occurrences against the frozen training validation split,
+  including 50 ConvFinQA report-row occurrences (25 distinct rows with replay) and one exact
+  India tool call. ConvFinQA report overlaps include shared table context in matching or
+  near-matching prompts. Finance diagnostics and validation loss cannot establish independent
+  generalization. The departments suite had 12/24 correct clarifications, including 0/4
+  for personal tax. All 24 India-200 tax comparisons used the phrase "better for you"
+  alongside both tool-computed totals. FinPilot is an educational calculator.
+
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
-extra: {}           # for example {model: "openai/gpt-oss-20b", reference_row: "gpt-oss-20b-sft-ep8"}
+extra:
+  model: "thinkingmachines/Inkling-2-Mini"
+  candidate: "v7"
+  candidate_scores: "83.0% base and 100.0% v7, three paired greedy runs, training seed 34"
+  final_result: "India-200 83.0% base and 100.0% v7 over three paired greedy runs (training seed 34); G1 strict 479/600; packed 1,692/2,018; BFCL 1,240/1,390 (89.2%); departments 221/240"

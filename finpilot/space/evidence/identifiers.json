@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ec758aa3d330ae29ba07687184181286330a30a8bc2268dd1b8512a17239df17",
+  "model": "Inkling-2-Mini",
+  "adapter": "Rishh00/finpilot-inkling-2-mini-sft-v7",
+  "dataset": "Rishh00/finpilot-sft-v7-data"
+}

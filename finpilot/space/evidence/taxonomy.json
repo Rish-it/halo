@@ -1,0 +1,48 @@
+{
+  "source_sha256": "0922f61c096bd753011aedbdac14b32059dac34493044c8fbce1096e8c23e067",
+  "total": 345,
+  "classes": [
+    {
+      "label": "Scorer strictness / dataset gold bugs",
+      "count": 72
+    },
+    {
+      "label": "Wrong operand / formula / span / count",
+      "count": 60
+    },
+    {
+      "label": "Wrong arg value (type / sign / parallel mismatch)",
+      "count": 54
+    },
+    {
+      "label": "Format / parse",
+      "count": 46
+    },
+    {
+      "label": "Extra call",
+      "count": 31
+    },
+    {
+      "label": "Scale / percent",
+      "count": 29
+    },
+    {
+      "label": "Missing call",
+      "count": 29
+    },
+    {
+      "label": "Wrong year / period",
+      "count": 18
+    },
+    {
+      "label": "Rounding / tolerance",
+      "count": 5
+    },
+    {
+      "label": "Wrong function",
+      "count": 1
+    }
+  ],
+  "invented": 8,
+  "rejected": 4
+}

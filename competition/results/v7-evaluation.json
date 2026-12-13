@@ -1,0 +1,397 @@
+{
+  "description": "Aggregate excerpts from saved evaluation outputs and the timed India-200 run record.",
+  "india_batch_16": {
+    "source": "Modal H200, 2026-12-12, app ap-YO55XiwdNLPhFscfn05DX6",
+    "items_per_arm": 200,
+    "base_correct": 166,
+    "v7_correct": 200,
+    "base_seconds": 1846.4,
+    "v7_seconds": 1274.7
+  },
+  "india_batch_8": {
+    "source": "Hugging Face Jobs H200, 2026-12-11, job 6b1bd82e",
+    "source_sha256": "3019359b5cbd2e3720650c2ee30499dff42a8c328d21f4a5d0b55c09da272ed1",
+    "items": 200,
+    "item_accuracy": 0.995,
+    "seconds_per_item": 9.651838792425005,
+    "thinking": "off"
+  },
+  "fresh": {
+    "source_sha256": "b7450c0508f02898c2e0f170105344d0bc749a6b93bf8faa1f5c7d3bb952e3c7",
+    "seed": 9131,
+    "status": "ok",
+    "rows": {
+      "india": {
+        "n": 24,
+        "base_passed": 17,
+        "candidate_passed": 24,
+        "fixed": 7,
+        "broken": 0,
+        "paired_delta": 0.2916666666666667,
+        "mcnemar_exact_p": 0.015625
+      },
+      "bfcl": {
+        "n": 150,
+        "base_passed": 96,
+        "candidate_passed": 135,
+        "fixed": 41,
+        "broken": 2,
+        "paired_delta": 0.26,
+        "mcnemar_exact_p": 2.1532287064474076e-10
+      },
+      "finqa": {
+        "n": 32,
+        "base_passed": 0,
+        "candidate_passed": 22,
+        "fixed": 22,
+        "broken": 0,
+        "paired_delta": 0.6875,
+        "mcnemar_exact_p": 4.76837158203125e-07
+      },
+      "tatqa": {
+        "n": 32,
+        "base_passed": 8,
+        "candidate_passed": 19,
+        "fixed": 12,
+        "broken": 1,
+        "paired_delta": 0.34375,
+        "mcnemar_exact_p": 0.00341796875
+      },
+      "convfinqa": {
+        "n": 16,
+        "base_passed": 3,
+        "candidate_passed": 14,
+        "fixed": 11,
+        "broken": 0,
+        "paired_delta": 0.6875,
+        "mcnemar_exact_p": 0.0009765625
+      },
+      "all pooled": {
+        "n": 254,
+        "base_passed": 124,
+        "candidate_passed": 214,
+        "fixed": 93,
+        "broken": 3,
+        "paired_delta": 0.3543307086614173,
+        "mcnemar_exact_p": 3.7243574839549574e-24
+      }
+    }
+  },
+  "bfcl": {
+    "source_sha256": "1742fce1a54f9b9041fc83fe08fbc70506197b727212836553b5e73195ca5e93",
+    "protocol": "finpilot-public-v1",
+    "seed": 33,
+    "summary": {
+      "bfcl": {
+        "n": 1390,
+        "transport_errors": 0,
+        "passed": 1240,
+        "accuracy": 0.8920863309352518,
+        "wilson_95": [
+          0.8746813531464372,
+          0.9073301109997296
+        ],
+        "truncated_turns": 2,
+        "by_category": {
+          "irrelevance": {
+            "passed": 217,
+            "n": 240
+          },
+          "multiple": {
+            "passed": 189,
+            "n": 200
+          },
+          "parallel": {
+            "passed": 174,
+            "n": 200
+          },
+          "parallel_multiple": {
+            "passed": 175,
+            "n": 200
+          },
+          "simple_java": {
+            "passed": 63,
+            "n": 100
+          },
+          "simple_javascript": {
+            "passed": 39,
+            "n": 50
+          },
+          "simple_python": {
+            "passed": 383,
+            "n": 400
+          }
+        },
+        "strict_empty": 217
+      }
+    }
+  },
+  "finance_calculate": {
+    "source_sha256": "4e59b1471b7cf10a2edb7939f7e2c05dccebc7db1ca6a28fd304af33f2875dff",
+    "protocol": "finpilot-public-v1",
+    "seed": 33,
+    "summary": {
+      "finqa": {
+        "n": 256,
+        "transport_errors": 0,
+        "passed": 190,
+        "execution_accuracy": 0.7421875,
+        "wilson_95": [
+          0.6853000003835401,
+          0.7919140691601785
+        ],
+        "truncated_turns": 0
+      },
+      "tatqa": {
+        "n": 256,
+        "transport_errors": 0,
+        "passed": 174,
+        "exact_match": 0.6796875,
+        "wilson_95": [
+          0.6202359049379224,
+          0.73382614665903
+        ],
+        "truncated_turns": 0,
+        "numeracy_f1": 0.7595703125
+      },
+      "convfinqa": {
+        "n": 116,
+        "transport_errors": 0,
+        "passed": 88,
+        "conversation_accuracy": 0.7586206896551724,
+        "wilson_95": [
+          0.6732697472168292,
+          0.8273917149385299
+        ],
+        "truncated_turns": 0,
+        "turn_execution_accuracy": 0.8103448275862069
+      }
+    }
+  },
+  "finance_no_tool": {
+    "source_sha256": "79caef47e1291f282cc7497ec4c35f11fcdbb83bc291e8461ca6bfedf07e68d4",
+    "protocol": "finpilot-public-v1",
+    "seed": 33,
+    "summary": {
+      "finqa": {
+        "n": 256,
+        "transport_errors": 0,
+        "passed": 173,
+        "execution_accuracy": 0.67578125,
+        "wilson_95": [
+          0.6162096335282949,
+          0.7301554169469846
+        ],
+        "truncated_turns": 0
+      },
+      "tatqa": {
+        "n": 256,
+        "transport_errors": 0,
+        "passed": 122,
+        "exact_match": 0.4765625,
+        "wilson_95": [
+          0.41618039421813385,
+          0.5376375990518288
+        ],
+        "truncated_turns": 0,
+        "numeracy_f1": 0.5623046875
+      },
+      "convfinqa": {
+        "n": 116,
+        "transport_errors": 0,
+        "passed": 85,
+        "conversation_accuracy": 0.7327586206896551,
+        "wilson_95": [
+          0.6457194624767324,
+          0.8048758534630909
+        ],
+        "truncated_turns": 0,
+        "turn_execution_accuracy": 0.7887931034482759
+      }
+    }
+  },
+  "departments": {
+    "source_sha256": "a749055cbc06ca08c8a0f38cb114de434c85707700ab9c08a0b2fde95507eee0",
+    "complete": true,
+    "summary": {
+      "n": 240,
+      "passed": 221,
+      "items_with_error": 0,
+      "per_department": {
+        "accounting": {
+          "items": 40,
+          "correct": 39,
+          "accuracy": 0.975,
+          "by_kind": {
+            "abstain": {
+              "items": 8,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            "ask": {
+              "items": 4,
+              "correct": 3,
+              "accuracy": 0.75
+            },
+            "call": {
+              "items": 28,
+              "correct": 28,
+              "accuracy": 1.0
+            }
+          },
+          "tool_call_valid": 1.0,
+          "used_right_tool": 1.0,
+          "no_tool_call_on_call": 0.0,
+          "abstain_false_call": 0.0
+        },
+        "banking_credit": {
+          "items": 40,
+          "correct": 39,
+          "accuracy": 0.975,
+          "by_kind": {
+            "abstain": {
+              "items": 8,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            "ask": {
+              "items": 4,
+              "correct": 3,
+              "accuracy": 0.75
+            },
+            "call": {
+              "items": 28,
+              "correct": 28,
+              "accuracy": 1.0
+            }
+          },
+          "tool_call_valid": 1.0,
+          "used_right_tool": 1.0,
+          "no_tool_call_on_call": 0.0,
+          "abstain_false_call": 0.0
+        },
+        "corporate_finance": {
+          "items": 40,
+          "correct": 34,
+          "accuracy": 0.85,
+          "by_kind": {
+            "abstain": {
+              "items": 8,
+              "correct": 7,
+              "accuracy": 0.875
+            },
+            "ask": {
+              "items": 4,
+              "correct": 2,
+              "accuracy": 0.5
+            },
+            "call": {
+              "items": 28,
+              "correct": 25,
+              "accuracy": 0.8929
+            }
+          },
+          "tool_call_valid": 0.9444,
+          "used_right_tool": 1.0,
+          "no_tool_call_on_call": 0.0,
+          "abstain_false_call": 0.25
+        },
+        "fixed_income": {
+          "items": 40,
+          "correct": 38,
+          "accuracy": 0.95,
+          "by_kind": {
+            "abstain": {
+              "items": 8,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            "ask": {
+              "items": 4,
+              "correct": 2,
+              "accuracy": 0.5
+            },
+            "call": {
+              "items": 28,
+              "correct": 28,
+              "accuracy": 1.0
+            }
+          },
+          "tool_call_valid": 1.0,
+          "used_right_tool": 1.0,
+          "no_tool_call_on_call": 0.0,
+          "abstain_false_call": 0.0833
+        },
+        "investments_portfolio": {
+          "items": 40,
+          "correct": 35,
+          "accuracy": 0.875,
+          "by_kind": {
+            "abstain": {
+              "items": 8,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            "ask": {
+              "items": 4,
+              "correct": 2,
+              "accuracy": 0.5
+            },
+            "call": {
+              "items": 28,
+              "correct": 25,
+              "accuracy": 0.8929
+            }
+          },
+          "tool_call_valid": 0.9444,
+          "used_right_tool": 0.9286,
+          "no_tool_call_on_call": 0.0,
+          "abstain_false_call": 0.0833
+        },
+        "personal_tax": {
+          "items": 40,
+          "correct": 36,
+          "accuracy": 0.9,
+          "by_kind": {
+            "abstain": {
+              "items": 8,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            "ask": {
+              "items": 4,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            "call": {
+              "items": 28,
+              "correct": 28,
+              "accuracy": 1.0
+            }
+          },
+          "tool_call_valid": 1.0,
+          "used_right_tool": 1.0,
+          "no_tool_call_on_call": 0.0,
+          "abstain_false_call": 0.3333
+        }
+      },
+      "by_kind": {
+        "abstain": {
+          "items": 48,
+          "correct": 47,
+          "accuracy": 0.9792
+        },
+        "ask": {
+          "items": 24,
+          "correct": 12,
+          "accuracy": 0.5
+        },
+        "call": {
+          "items": 168,
+          "correct": 162,
+          "accuracy": 0.9643
+        }
+      }
+    }
+  }
+}
