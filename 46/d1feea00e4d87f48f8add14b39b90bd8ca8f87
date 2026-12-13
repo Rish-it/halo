@@ -1,0 +1,29 @@
+README.md
+  s_d71e4cdf38544a::t_3041a3c04eda8d 1-8,33
+competition/RELEASE.md
+  s_d71e4cdf38544a::t_4fb4385f9ba96a 5-8,13-18,26,36,46
+competition/SUBMISSION.md
+  s_d71e4cdf38544a::t_cb14845e7c16a5 5-8
+competition/cards/dataset.md
+  s_d71e4cdf38544a::t_9bdbc5c53424d5 16-19,48
+competition/cards/model.md
+  s_d71e4cdf38544a::t_3f75f3fb015ad3 13-16,23
+competition/submission.yaml
+  s_d71e4cdf38544a::t_5e779b65a96f2c 217
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "46d1feea00e4d87f48f8add14b39b90bd8ca8f87",
+  "prompts": {},
+  "sessions": {
+    "s_d71e4cdf38544a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bde-5ffb-7ab1-a6ad-c1c532fe0d29",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
