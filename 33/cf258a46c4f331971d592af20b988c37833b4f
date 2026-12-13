@@ -1,0 +1,31 @@
+finpilot/build_n48.py
+  s_5021304e11d92a::t_1ea4cbf82e0249 1-299
+finpilot/n48_tokens.py
+  s_15ffbc62f99505::t_5911c61b5617ae 1-79
+finpilot/test_build_n48.py
+  s_5021304e11d92a::t_58aa46ebb8f6a5 1-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "33cf258a46c4f331971d592af20b988c37833b4f",
+  "prompts": {},
+  "sessions": {
+    "s_15ffbc62f99505": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26f4c-e49d-71b0-bae3-357848855028",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_5021304e11d92a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26fac-b91f-7501-98c3-75bcdfa31c6a",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
