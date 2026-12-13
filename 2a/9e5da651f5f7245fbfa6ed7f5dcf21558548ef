@@ -1,0 +1,21 @@
+ops/reports/E9-forgetting.md
+  s_59594d5fb89fe3::t_d424d20482651e 1-17
+ops/research/E9-forgetting.md
+  s_59594d5fb89fe3::t_701c96ba33c026 1-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2a9e5da651f5f7245fbfa6ed7f5dcf21558548ef",
+  "prompts": {},
+  "sessions": {
+    "s_59594d5fb89fe3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26ade-64de-77c0-841f-12881a11c889",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
