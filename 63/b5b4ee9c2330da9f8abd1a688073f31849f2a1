@@ -1,0 +1,21 @@
+ops/reports/E7-data-scaling.md
+  s_b2712e102c12d9::t_e088fdc5716642 1-56
+ops/research/E7-data-scaling.md
+  s_b2712e102c12d9::t_c6fb85d9ec6654 1-411
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "63b5b4ee9c2330da9f8abd1a688073f31849f2a1",
+  "prompts": {},
+  "sessions": {
+    "s_b2712e102c12d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26ade-64de-77c0-841f-12881a11c889",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
