@@ -1,0 +1,39 @@
+finpilot/agent/__init__.py
+  s_25793dde858195::t_67d2a26f4cfa36 1-13
+finpilot/agent/api.py
+  s_25793dde858195::t_bfc8448288b077 1-124
+finpilot/agent/core.py
+  s_25793dde858195::t_d2d3ae3857fe99 1-176
+finpilot/agent/memory.py
+  s_64eb0d9761cf31::t_9d397bb0fd9f3c 1-178
+finpilot/agent/store.py
+  s_64eb0d9761cf31::t_4a2a89a1aebff9 1-205
+finpilot/agent/tools.py
+  s_25793dde858195::t_7485da25aa0d2c 1-86
+finpilot/test_agent_api.py
+  s_25793dde858195::t_32201092aaa5ec 1-289
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fc3895baf4cbc20b2239686ba5056b0fac4f80a3",
+  "prompts": {},
+  "sessions": {
+    "s_25793dde858195": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26d9b-c506-7af3-974b-dffaeb2fcf41",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_64eb0d9761cf31": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26d9b-c506-7af3-974b-dffaeb2fcf41",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
