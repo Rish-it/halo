@@ -1,0 +1,29 @@
+ops/reports/E6-eval-gates.md
+  s_59594d5fb89fe3::t_b5b1c09f5c8c34 1-20
+ops/research/E6-eval-gates.md
+  s_2696fafaa3ae54::t_0d3e8ec69d1232 1-521
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f03cbca2810556040dbc58b430e4aed7b66e767c",
+  "prompts": {},
+  "sessions": {
+    "s_2696fafaa3ae54": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a8c-1c98-7342-949f-760e870add5a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_59594d5fb89fe3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26ade-64de-77c0-841f-12881a11c889",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
