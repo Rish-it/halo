@@ -1,0 +1,28 @@
+finpilot/fintools.py
+  h_0e3d6b6eb02b89 18,22,857
+finpilot/fintools_eu.py
+  h_0e3d6b6eb02b89 1-109
+finpilot/fintools_uk.py
+  h_0e3d6b6eb02b89 29-34,100-117,152-162,164-167
+finpilot/fintools_us.py
+  h_0e3d6b6eb02b89 32-43,113-142,188-206,208-211
+finpilot/gen_global_eval.py
+  h_0e3d6b6eb02b89 1-1094
+finpilot/score_global_eval.py
+  h_0e3d6b6eb02b89 1-151
+finpilot/test_global_eval.py
+  h_0e3d6b6eb02b89 1-112
+ops/reports/G1-global-eval.md
+  h_0e3d6b6eb02b89 1-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1e2dfa15605932403c2ba6f663855773930cd19a",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
