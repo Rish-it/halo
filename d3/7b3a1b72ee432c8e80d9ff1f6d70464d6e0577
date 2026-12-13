@@ -1,0 +1,19 @@
+finpilot/test_build_d14.py
+  s_91e7f67fd23297::t_86f90d0f0ed199 1-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d37b3a1b72ee432c8e80d9ff1f6d70464d6e0577",
+  "prompts": {},
+  "sessions": {
+    "s_91e7f67fd23297": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26b9d-0134-7250-b36c-164b7c4ebba8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
