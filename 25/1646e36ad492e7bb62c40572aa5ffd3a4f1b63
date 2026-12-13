@@ -1,0 +1,29 @@
+data/d16/D16d-india-rows/audits.py
+  s_b26c18f4ba1fcc::t_3f8527888ff1c3 1-49
+data/d16/D16d-india-rows/gen.py
+  s_93f09c6e13f828::t_2822e22557e845 1-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "251646e36ad492e7bb62c40572aa5ffd3a4f1b63",
+  "prompts": {},
+  "sessions": {
+    "s_93f09c6e13f828": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26f51-399a-7ee1-9813-518b1dc33c21",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_b26c18f4ba1fcc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f51-399a-7ee1-9813-518b1dc33c21",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
