@@ -1,0 +1,16 @@
+finpilot/gen_global_core.py
+  h_0e3d6b6eb02b89 1-700
+ops/reports/core-invest.md
+  h_0e3d6b6eb02b89 1-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9561f7b3626e63d2b550c61d2a646525e3c2263c",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
