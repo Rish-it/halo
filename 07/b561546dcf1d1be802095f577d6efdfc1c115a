@@ -1,0 +1,37 @@
+finpilot/n47_engine.sh
+  s_25793dde858195::t_67697dcfe23999 1-55
+finpilot/n47_eval.sh
+  s_64eb0d9761cf31::t_aae6ee2622a621 1-161
+finpilot/n47_launch.sh
+  s_25793dde858195::t_3d118ef120c4f0 1-87
+finpilot/test_n47.py
+  s_25793dde858195::t_1f829144a69e15 1-68
+finpilot/train_n47.py
+  s_25793dde858195::t_8c1bf647e667b5 1-172
+finpilot/v2_probe.py
+  s_25793dde858195::t_e5728cdfd74061 1-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "07b561546dcf1d1be802095f577d6efdfc1c115a",
+  "prompts": {},
+  "sessions": {
+    "s_25793dde858195": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26d9b-c506-7af3-974b-dffaeb2fcf41",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    },
+    "s_64eb0d9761cf31": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26d9b-c506-7af3-974b-dffaeb2fcf41",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
