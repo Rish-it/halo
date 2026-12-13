@@ -1,0 +1,20 @@
+finpilot/fintools_us.py
+  h_0e3d6b6eb02b89 30-37,39-51,110,114-115,119-120,124-195,241-283,285-296
+finpilot/gen_us_retire.py
+  h_0e3d6b6eb02b89 1-508
+finpilot/test_gen_us_retire.py
+  h_0e3d6b6eb02b89 1-58
+ops/reports/D6-us-retire.md
+  h_0e3d6b6eb02b89 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ffd0f5d580b4690c9e85e14640b133977e8a32e7",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
