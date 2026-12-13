@@ -1,0 +1,18 @@
+finpilot/fintools_global.py
+  h_0e3d6b6eb02b89 1-232
+finpilot/gen_d9_funccall.py
+  h_0e3d6b6eb02b89 1-1391
+ops/reports/D9-funccall.md
+  h_0e3d6b6eb02b89 1-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d9d84e7d1f751ab63da88ae99d30e47c9dab61e1",
+  "prompts": {},
+  "humans": {
+    "h_0e3d6b6eb02b89": {
+      "author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
