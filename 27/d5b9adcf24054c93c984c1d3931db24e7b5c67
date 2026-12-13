@@ -1,0 +1,23 @@
+finpilot/build_n49.py
+  s_13f1a0b02fc04c::t_cad51908ade010 1-216
+finpilot/n49_cpu.sh
+  s_13f1a0b02fc04c::t_af4cf37b1fafda 1-19
+finpilot/n49_stage.py
+  s_13f1a0b02fc04c::t_ce813a6e8f12d4 1-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "27d5b9adcf24054c93c984c1d3931db24e7b5c67",
+  "prompts": {},
+  "sessions": {
+    "s_13f1a0b02fc04c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26f9d-dac3-7ba2-958d-a8735d66cab0",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
