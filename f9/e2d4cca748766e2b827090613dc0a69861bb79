@@ -1,0 +1,31 @@
+competition/RELEASE.md
+  s_b9fd82a6f58d8c::t_3d620e8bbc3889 1-63
+competition/SUBMISSION.md
+  s_b9fd82a6f58d8c::t_25917cbea915a7 1,3,5,7,11-13,17-19,21,24-31,36,40
+competition/cards/dataset.md
+  s_b9fd82a6f58d8c::t_116385909f48e2 1-44
+competition/cards/model.md
+  s_b9fd82a6f58d8c::t_edc087de6d3120 1-36
+competition/results/india-repeats.json
+  s_b9fd82a6f58d8c::t_662ac8d1428b6a 1-41
+competition/results/v7-evaluation.json
+  s_b9fd82a6f58d8c::t_481a94a144c2ec 1-397
+competition/submission.yaml
+  s_b9fd82a6f58d8c::t_3e5f79baea2fb1 31,34-42,52-53,63-75,85-118,141-174,182-188,215-223,228-263,267-271
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f9e2d4cca748766e2b827090613dc0a69861bb79",
+  "prompts": {},
+  "sessions": {
+    "s_b9fd82a6f58d8c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26bde-5ffb-7ab1-a6ad-c1c532fe0d29",
+        "model": "unknown"
+      },
+      "human_author": "Rishit Sharma <rishitsharmar89@gmail.com>"
+    }
+  }
+}
